@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · RingUTF8Proc</title>
+<meta name="description" content="Unicode text processing for Ring with utf8proc: normalization, case mapping, grapheme clusters, display width, Arabic text and more.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">U</span>RingUTF8Proc<small>Unicode for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html" class="cur">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>Reference</h4>
+<a href="api.html">API reference</a>
+<a href="source.html">Source reference</a>
+</nav>
+<main>
+<article>
+
+<h2 id="introduction">Introduction<a class="anchor" href="#introduction">#</a></h2>
+<p>RingUTF8Proc package for the Ring programming language</p>
+<p>RingUTF8Proc brings Unicode text processing to Ring using the utf8proc library (version 2.12.0, Unicode 18.0.0). Use it to normalize strings, convert the case of any script, compare strings ignoring case and accents, split text into user-perceived characters (grapheme clusters), measure the display width of text in terminals, and read the Unicode properties of characters.</p>
+<p>The package has two layers:</p>
+<ol><li><strong>C Extension</strong> (<code>ring/extensions/ringutf8proc</code>): <code>utf8proc.cf</code> is processed by the Ring code generator to produce <code>ring_utf8proc.c</code>, which wraps the utf8proc API. The utf8proc source code is bundled in the <code>utf8proc</code> folder and compiled with the extension, so there are no external dependencies.</li><li><strong>Ring Library</strong> (<code>ring/libraries/utf8proclib</code>): the <code>unicode*()</code> functions and the <code>UnicodeString</code> class.</li></ol>
+<h2 id="features">Features<a class="anchor" href="#features">#</a></h2>
+<ul><li>Normalization forms NFC, NFD, NFKC, NFKD and NFKC_Casefold</li><li>Upper, lower and title case for all the scripts that have letter case (Latin, Greek, Cyrillic, Armenian, ...)</li><li>Case folding and case-insensitive comparison</li><li>Canonical comparison (<code>"é"</code> as one codepoint equals <code>"e"</code> + combining accent)</li><li>Grapheme clusters (UAX #29): emoji ZWJ sequences, flags, skin tones, combining marks and Indic scripts count as one character</li><li>Grapheme-aware length, reverse and substrings</li><li>Display width for aligning tables that contain East Asian characters and emoji</li><li>Character properties: category, bidi class, combining class, width and more</li><li>Text cleanup: remove accents and diacritics (including Arabic Tashkeel), control characters and ignorable characters, lump similar punctuation, create URL slugs</li><li>Words, and line wrapping by display width (including East Asian text without spaces)</li><li>Sorting, comparing and searching that ignore case, accents and width differences</li><li>Trim of all the Unicode white space, and find and replace by whole characters</li><li>Arabic text: remove Tashkeel and Tatweel, unify the Alef forms, normalize presentation forms and ligatures, search and sort ignoring these differences</li><li>Digits of all the scripts: convert between ASCII, Arabic-Indic and Persian digits, and get the value of any decimal digit</li><li>Arabic shaping (presentation forms and Lam-Alef ligatures, also for Persian and Urdu letters) and bidirectional visual order, for Windows Terminal, game engines (RayLib, SDL, Allegro) and simple PDF writers</li><li>UTF-8 validation and replacing invalid bytes with U+FFFD</li><li>Fast: the loops over characters run in C (200,000 characters are measured or wrapped in a few milliseconds)</li><li>Tested on Windows (x64) and Linux (x64) with the same results, with unit tests and a fuzz test</li><li>Direct access to the utf8proc functions and options</li></ul>
+<h2 id="where-to-go-next">Where to go next<a class="anchor" href="#where-to-go-next">#</a></h2>
+<ul><li><a href="getting-started.html">Getting started</a>: install, and the first program.</li><li><a href="api.html">API reference</a>: every function and the UnicodeString class.</li><li><a href="samples.html">Samples</a>: the programs of the package.</li><li><a href="source.html">Source reference</a>: the Ring library files with their comments.</li></ul>
+<h2 id="license">License<a class="anchor" href="#license">#</a></h2>
+<p>MIT License.</p>
+<div class="pager"><span></span><a class="next" href="getting-started.html"><small>Next</small>Getting started</a></div>
+<footer class="site">RingUTF8Proc - Unicode for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

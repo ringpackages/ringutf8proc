@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · RingUTF8Proc</title>
+<meta name="description" content="Install the package and write the first program.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">U</span>RingUTF8Proc<small>Unicode for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html" class="cur">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>Reference</h4>
+<a href="api.html">API reference</a>
+<a href="source.html">Source reference</a>
+</nav>
+<main>
+<article>
+<h1>Getting started</h1><p class="lead">Install the package and write the first program.</p>
+<h2 id="install">Install<a class="anchor" href="#install">#</a></h2>
+<p>Install the package with <strong>RingPM</strong>, the Ring package manager, in one step:</p>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Shell</span><button class="copy" type="button">Copy</button></div><pre><code>ringpm install ringutf8proc from ringpackages</code></pre></div>
+<h2 id="screen-shot">Screen shot<a class="anchor" href="#screen-shot">#</a></h2>
+<figure class="shot"><img src="img/ringutf8proc_shot1.png" alt="Screen Shot 1" loading="lazy"><figcaption>Screen Shot 1</figcaption></figure>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()           <span class="c"># Use UTF-8 in the Windows console</span>
+
+	<span class="c"># Normalization and comparison</span>
+	? unicodeEqual(<span class="s">"Café"</span>, <span class="s">"Cafe"</span> + unicodeChar(0x301))   <span class="c"># 1</span>
+	? unicodeEqualIgnoreCase(<span class="s">"STRASSE"</span>, <span class="s">"straße"</span>)          <span class="c"># 1</span>
+
+	<span class="c"># Case mapping</span>
+	? unicodeUpper(<span class="s">"élan vital"</span>)                           <span class="c"># ÉLAN VITAL</span>
+	? unicodeTitle(<span class="s">"москва"</span>)                               <span class="c"># Москва</span>
+
+	<span class="c"># Grapheme clusters</span>
+	cText = <span class="s">"👨‍👩‍👧🇪🇬é"</span>
+	? len(cText)                                           <span class="c"># 28 bytes</span>
+	? unicodeLength(cText)                                 <span class="c"># 8 codepoints</span>
+	? unicodeGraphemeCount(cText)                          <span class="c"># 3 characters</span>
+	? unicodeReverse(<span class="s">"abc🇪🇬"</span>)                              <span class="c"># 🇪🇬cba</span>
+
+	<span class="c"># Display width</span>
+	? unicodePadRight(<span class="s">"日本語"</span>, <span class="n">10</span>) + <span class="s">"|"</span>                   <span class="c"># 日本語    |</span>
+
+	<span class="c"># Text cleanup</span>
+	? unicodeStripMarks(<span class="s">"Crème Brûlée"</span>)                    <span class="c"># Creme Brulee</span>
+	? unicodeSlug(<span class="s">"Crème Brûlée — Recipe #1"</span>)              <span class="c"># creme-brulee-recipe-1</span>
+
+	<span class="c"># The UnicodeString class</span>
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"Crème Brûlée"</span>)
+	? oText.<span class="f">stripMarks</span>().<span class="f">toUpper</span>().<span class="f">value</span>()                 <span class="c"># CREME BRULEE</span></code></pre></div>
+<p>Put the program code inside <code>func main</code> (as in the samples): the library functions use local variables such as <code>x</code> and <code>nCount</code>, and in Ring a function that assigns to a name that exists as a global variable changes the global variable.</p>
+<hr>
+<div class="pager"><a href="index.html"><small>Previous</small>Overview</a><a class="next" href="samples.html"><small>Next</small>Samples</a></div>
+<footer class="site">RingUTF8Proc - Unicode for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>
