@@ -132,8 +132,1922 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; word-break: break-word; }
 <footer class="site">RingUTF8Proc - Unicode for Ring, made with ringdoc.</footer>
 </article></section><section class="part" id="p-samples"><article>
 <h1>Samples</h1><p class="lead">The sample programs of the package.</p>
-<p>See the folder <code>ring/samples/UsingUTF8Proc</code>:</p>
-<div class="tablewrap"><table><thead><tr><th>Sample</th><th>Description</th></tr></thead><tbody><tr><td><code>test01_library_info.ring</code></td><td>Versions</td></tr><tr><td><code>test02_normalization.ring</code></td><td>NFC, NFD, NFKC and NFKD</td></tr><tr><td><code>test03_case_mapping.ring</code></td><td>Case mapping for many scripts</td></tr><tr><td><code>test04_compare_strings.ring</code></td><td>Exact, canonical and case-insensitive comparison</td></tr><tr><td><code>test05_codepoints.ring</code></td><td>Codepoints and <code>utf8proc_iterate()</code></td></tr><tr><td><code>test06_graphemes.ring</code></td><td>Grapheme clusters, reverse and substrings</td></tr><tr><td><code>test07_display_width.ring</code></td><td>Aligned tables with wide characters and emoji</td></tr><tr><td><code>test08_char_properties.ring</code></td><td>Character properties and classification</td></tr><tr><td><code>test09_validation.ring</code></td><td>Invalid UTF-8 and errors</td></tr><tr><td><code>test10_text_cleanup.ring</code></td><td>Strip marks, lump, controls and slugs</td></tr><tr><td><code>test11_arabic_text.ring</code></td><td>Arabic Tashkeel, presentation forms and digits</td></tr><tr><td><code>test12_unicodestring_class.ring</code></td><td>The <code>UnicodeString</code> class</td></tr><tr><td><code>test13_low_level_api.ring</code></td><td>utf8proc options, decomposition and grapheme breaks</td></tr><tr><td><code>test14_search.ring</code></td><td>Search that ignores case, accents and width</td></tr><tr><td><code>test15_unit_tests.ring</code></td><td>Unit tests</td></tr><tr><td><code>test16_words_and_wrap.ring</code></td><td>Words and line wrapping</td></tr><tr><td><code>test17_sort_and_search.ring</code></td><td>Sorting, comparing and searching</td></tr><tr><td><code>test18_trim_find_replace.ring</code></td><td>Trim, find and replace by characters</td></tr><tr><td><code>test19_fuzz_test.ring</code></td><td>Fuzz test with random text (including Arabic) and invalid UTF-8 (expected result: <code>Problems: 0</code>)</td></tr><tr><td><code>test20_arabic_tashkeel.ring</code></td><td>Arabic Tashkeel: count, show and remove</td></tr><tr><td><code>test21_arabic_normalization.ring</code></td><td>Alef forms, Tatweel, presentation forms, ligatures and search keys</td></tr><tr><td><code>test22_arabic_search.ring</code></td><td>Searching Arabic book titles ignoring Tashkeel, Hamza forms and digit forms</td></tr><tr><td><code>test23_arabic_sort.ring</code></td><td>Sorting Arabic words in the order of the alphabet</td></tr><tr><td><code>test24_arabic_digits.ring</code></td><td>Arabic-Indic and Persian digits, and calculations with them</td></tr><tr><td><code>test25_arabic_words_wrap.ring</code></td><td>Arabic words, word frequency, wrapping and truncating</td></tr><tr><td><code>test26_arabic_properties.ring</code></td><td>Categories, bidi classes and widths of Arabic characters</td></tr><tr><td><code>test27_arabic_unit_tests.ring</code></td><td>Unit tests for Arabic text</td></tr><tr><td><code>test28_arabic_shaping.ring</code></td><td>The presentation forms table and shaping words (Arabic and Persian)</td></tr><tr><td><code>test29_bidi_visual.ring</code></td><td>Logical and visual order of mixed text, numbers, brackets and lines</td></tr><tr><td><code>test30_arabic_terminal.ring</code></td><td>Printing Arabic in Windows Terminal: a right aligned paragraph and a table</td></tr><tr><td><code>test31_from_utf8lib.ring</code></td><td>The UTF8Lib functions and the functions that replace them</td></tr><tr><td><code>test32_shaping_bidi_unit_tests.ring</code></td><td>Unit tests for shaping, visual order, scripts and utilities</td></tr></tbody></table></div>
+<p>See the folder <code>ring/samples/UsingUTF8Proc</code>: See the folder <code>ring/samples/UsingUTF8Proc</code>. Each sample name links to its source code in this documentation (below the table) and to the file on GitHub.</p>
+<div class="tablewrap"><table><thead><tr><th>Sample</th><th>Description</th><th>Code</th></tr></thead><tbody><tr><td><a href="#p-samples-test01libraryinforing"><code>test01_library_info.ring</code></a></td><td>Versions</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test01_library_info.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test02normalizationring"><code>test02_normalization.ring</code></a></td><td>NFC, NFD, NFKC and NFKD</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test02_normalization.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test03casemappingring"><code>test03_case_mapping.ring</code></a></td><td>Case mapping for many scripts</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test03_case_mapping.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test04comparestringsring"><code>test04_compare_strings.ring</code></a></td><td>Exact, canonical and case-insensitive comparison</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test04_compare_strings.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test05codepointsring"><code>test05_codepoints.ring</code></a></td><td>Codepoints and <code>utf8proc_iterate()</code></td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test05_codepoints.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test06graphemesring"><code>test06_graphemes.ring</code></a></td><td>Grapheme clusters, reverse and substrings</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test06_graphemes.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test07displaywidthring"><code>test07_display_width.ring</code></a></td><td>Aligned tables with wide characters and emoji</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test07_display_width.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test08charpropertiesring"><code>test08_char_properties.ring</code></a></td><td>Character properties and classification</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test08_char_properties.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test09validationring"><code>test09_validation.ring</code></a></td><td>Invalid UTF-8 and errors</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test09_validation.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test10textcleanupring"><code>test10_text_cleanup.ring</code></a></td><td>Strip marks, lump, controls and slugs</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test10_text_cleanup.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test11arabictextring"><code>test11_arabic_text.ring</code></a></td><td>Arabic Tashkeel, presentation forms and digits</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test11_arabic_text.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test12unicodestringclassring"><code>test12_unicodestring_class.ring</code></a></td><td>The <code>UnicodeString</code> class</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test12_unicodestring_class.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test13lowlevelapiring"><code>test13_low_level_api.ring</code></a></td><td>utf8proc options, decomposition and grapheme breaks</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test13_low_level_api.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test14searchring"><code>test14_search.ring</code></a></td><td>Search that ignores case, accents and width</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test14_search.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test15unittestsring"><code>test15_unit_tests.ring</code></a></td><td>Unit tests</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test15_unit_tests.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test16wordsandwrapring"><code>test16_words_and_wrap.ring</code></a></td><td>Words and line wrapping</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test16_words_and_wrap.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test17sortandsearchring"><code>test17_sort_and_search.ring</code></a></td><td>Sorting, comparing and searching</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test17_sort_and_search.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test18trimfindreplacering"><code>test18_trim_find_replace.ring</code></a></td><td>Trim, find and replace by characters</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test18_trim_find_replace.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test19fuzztestring"><code>test19_fuzz_test.ring</code></a></td><td>Fuzz test with random text (including Arabic) and invalid UTF-8 (expected result: <code>Problems: 0</code>)</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test19_fuzz_test.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test20arabictashkeelring"><code>test20_arabic_tashkeel.ring</code></a></td><td>Arabic Tashkeel: count, show and remove</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test20_arabic_tashkeel.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test21arabicnormalizationring"><code>test21_arabic_normalization.ring</code></a></td><td>Alef forms, Tatweel, presentation forms, ligatures and search keys</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test21_arabic_normalization.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test22arabicsearchring"><code>test22_arabic_search.ring</code></a></td><td>Searching Arabic book titles ignoring Tashkeel, Hamza forms and digit forms</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test22_arabic_search.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test23arabicsortring"><code>test23_arabic_sort.ring</code></a></td><td>Sorting Arabic words in the order of the alphabet</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test23_arabic_sort.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test24arabicdigitsring"><code>test24_arabic_digits.ring</code></a></td><td>Arabic-Indic and Persian digits, and calculations with them</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test24_arabic_digits.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test25arabicwordswrapring"><code>test25_arabic_words_wrap.ring</code></a></td><td>Arabic words, word frequency, wrapping and truncating</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test25_arabic_words_wrap.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test26arabicpropertiesring"><code>test26_arabic_properties.ring</code></a></td><td>Categories, bidi classes and widths of Arabic characters</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test26_arabic_properties.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test27arabicunittestsring"><code>test27_arabic_unit_tests.ring</code></a></td><td>Unit tests for Arabic text</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test27_arabic_unit_tests.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test28arabicshapingring"><code>test28_arabic_shaping.ring</code></a></td><td>The presentation forms table and shaping words (Arabic and Persian)</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test28_arabic_shaping.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test29bidivisualring"><code>test29_bidi_visual.ring</code></a></td><td>Logical and visual order of mixed text, numbers, brackets and lines</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test29_bidi_visual.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test30arabicterminalring"><code>test30_arabic_terminal.ring</code></a></td><td>Printing Arabic in Windows Terminal: a right aligned paragraph and a table</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test30_arabic_terminal.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test31fromutf8libring"><code>test31_from_utf8lib.ring</code></a></td><td>The UTF8Lib functions and the functions that replace them</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test31_from_utf8lib.ring">GitHub</a></td></tr><tr><td><a href="#p-samples-test32shapingbidiunittestsring"><code>test32_shaping_bidi_unit_tests.ring</code></a></td><td>Unit tests for shaping, visual order, scripts and utilities</td><td><a href="https://github.com/ringpackages/ringutf8proc/blob/main/samples/UsingUTF8Proc/test32_shaping_bidi_unit_tests.ring">GitHub</a></td></tr></tbody></table></div>
+<h2 id="p-samples-source-code">Source code<a class="anchor" href="#p-samples-source-code">#</a></h2>
+<h3 id="p-samples-test01libraryinforing">test01_library_info.ring<a class="anchor" href="#p-samples-test01libraryinforing">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test01_library_info.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test01_library_info.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Library and Unicode version information</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	? <span class="s">"utf8proc version : "</span> + unicodeLibVersion()
+	? <span class="s">"Unicode version  : "</span> + unicodeVersion()
+	? <span class="s">"Header version   : "</span> + UTF8PROC_VERSION_MAJOR + <span class="s">"."</span> + UTF8PROC_VERSION_MINOR + <span class="s">"."</span> + UTF8PROC_VERSION_PATCH</code></pre></div></details>
+<h3 id="p-samples-test02normalizationring">test02_normalization.ring<a class="anchor" href="#p-samples-test02normalizationring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test02_normalization.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test02_normalization.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Unicode normalization: the same text can be stored using different codepoints</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># "é" as one codepoint (U+00E9) and as "e" + combining acute accent (U+0301)</span>
+	cComposed = unicodeChar(0xE9)
+	cDecomposed = <span class="s">"e"</span> + unicodeChar(0x301)
+
+	? <span class="s">"Composed   : "</span> + cComposed + <span class="s">"  "</span> + unicodeToHex(cComposed) + <span class="s">"  ("</span> + len(cComposed) + <span class="s">" bytes)"</span>
+	? <span class="s">"Decomposed : "</span> + cDecomposed + <span class="s">"  "</span> + unicodeToHex(cDecomposed) + <span class="s">"  ("</span> + len(cDecomposed) + <span class="s">" bytes)"</span>
+	? <span class="s">"Same bytes          : "</span> + (cComposed = cDecomposed)
+	? <span class="s">"Same after NFC      : "</span> + (unicodeNFC(cComposed) = unicodeNFC(cDecomposed))
+	? <span class="s">"unicodeEqual()      : "</span> + unicodeEqual(cComposed, cDecomposed)
+	? <span class="s">""</span>
+
+	<span class="c"># The four normalization forms</span>
+	aTexts = [<span class="s">"Café"</span>, <span class="s">"ﬁle"</span>, <span class="s">"x²"</span>, <span class="s">"①②③"</span>, <span class="s">"Ｒｉｎｇ"</span>, <span class="s">"Å"</span>]
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText = aTexts[x]
+		? <span class="s">"Text: "</span> + cText
+		? <span class="s">"   NFC  : "</span> + unicodePadRight(unicodeNFC(cText), <span class="n">10</span>) + unicodeToHex(unicodeNFC(cText))
+		? <span class="s">"   NFD  : "</span> + unicodePadRight(unicodeNFD(cText), <span class="n">10</span>) + unicodeToHex(unicodeNFD(cText))
+		? <span class="s">"   NFKC : "</span> + unicodePadRight(unicodeNFKC(cText), <span class="n">10</span>) + unicodeToHex(unicodeNFKC(cText))
+		? <span class="s">"   NFKD : "</span> + unicodePadRight(unicodeNFKD(cText), <span class="n">10</span>) + unicodeToHex(unicodeNFKD(cText))
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Check the form of a string</span>
+	? <span class="s">"Is NFC (composed)   : "</span> + unicodeIsNormalized(cComposed, UNICODE_NFC)
+	? <span class="s">"Is NFC (decomposed) : "</span> + unicodeIsNormalized(cDecomposed, UNICODE_NFC)
+	? <span class="s">"Is NFD (decomposed) : "</span> + unicodeIsNormalized(cDecomposed, UNICODE_NFD)
+	? <span class="s">"NFKC_Casefold       : "</span> + unicodeNormalize(<span class="s">"Ｓtraße ﬁ"</span>, UNICODE_NFKC_CASEFOLD)</code></pre></div></details>
+<h3 id="p-samples-test03casemappingring">test03_case_mapping.ring<a class="anchor" href="#p-samples-test03casemappingring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test03_case_mapping.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test03_case_mapping.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Case mapping for all the scripts that have letter case</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aTexts = [
+		<span class="s">"hello world"</span>,
+		<span class="s">"ÉCOLE ÉTÉ"</span>,
+		<span class="s">"İstanbul ıi"</span>,
+		<span class="s">"ΑΘΗΝΑ Σοφία"</span>,
+		<span class="s">"москва"</span>,
+		<span class="s">"ǆungla ǉubav"</span>,
+		<span class="s">"don't stop"</span>
+	]
+
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText = aTexts[x]
+		? <span class="s">"Text  : "</span> + cText
+		? <span class="s">"Upper : "</span> + unicodeUpper(cText)
+		? <span class="s">"Lower : "</span> + unicodeLower(cText)
+		? <span class="s">"Title : "</span> + unicodeTitle(cText)
+		? <span class="s">"Fold  : "</span> + unicodeCaseFold(cText)
+		? <span class="s">""</span>
+	<span class="k">next</span>
+
+	<span class="c"># The Ring upper() and lower() functions change only the ASCII letters</span>
+	? <span class="s">"Ring upper()   : "</span> + upper(<span class="s">"élan vital"</span>)
+	? <span class="s">"unicodeUpper() : "</span> + unicodeUpper(<span class="s">"élan vital"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># Case mapping of one codepoint</span>
+	? <span class="s">"utf8proc_toupper(0x3B1) = "</span> + unicodeChar(utf8proc_toupper(0x3B1))
+	? <span class="s">"utf8proc_tolower(0x410) = "</span> + unicodeChar(utf8proc_tolower(0x410))
+	? <span class="s">"utf8proc_totitle(0x1C6) = "</span> + unicodeChar(utf8proc_totitle(0x1C6))</code></pre></div></details>
+<h3 id="p-samples-test04comparestringsring">test04_compare_strings.ring<a class="anchor" href="#p-samples-test04comparestringsring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test04_compare_strings.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test04_compare_strings.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Comparing strings: exact, canonical (NFC) and case-insensitive</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aPairs = [
+		[<span class="s">"Ring"</span>, <span class="s">"Ring"</span>],
+		[<span class="s">"Ring"</span>, <span class="s">"RING"</span>],
+		[<span class="s">"Café"</span>, <span class="s">"Cafe"</span> + unicodeChar(0x301)],
+		[<span class="s">"Straße"</span>, <span class="s">"STRASSE"</span>],
+		[<span class="s">"ﬁle"</span>, <span class="s">"FILE"</span>],
+		[<span class="s">"ΣΟΦΙΑ"</span>, <span class="s">"σοφια"</span>],
+		[<span class="s">"Ｒｉｎｇ"</span>, <span class="s">"ring"</span>],
+		[<span class="s">"apple"</span>, <span class="s">"orange"</span>]
+	]
+
+	? unicodePadRight(<span class="s">"Text 1"</span>, <span class="n">10</span>) + unicodePadRight(<span class="s">"Text 2"</span>, <span class="n">12</span>) + unicodePadRight(<span class="s">"Exact"</span>, <span class="n">8</span>) +
+	  unicodePadRight(<span class="s">"Equal"</span>, <span class="n">8</span>) + <span class="s">"Ignore Case"</span>
+	? copy(<span class="s">"-"</span>, <span class="n">50</span>)
+	nCount = len(aPairs)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText1 = aPairs[x][<span class="n">1</span>]
+		cText2 = aPairs[x][<span class="n">2</span>]
+		? unicodePadRight(cText1, <span class="n">10</span>) + unicodePadRight(cText2, <span class="n">12</span>) +
+		  unicodePadRight(<span class="s">""</span> + (cText1 = cText2), <span class="n">8</span>) +
+		  unicodePadRight(<span class="s">""</span> + unicodeEqual(cText1, cText2), <span class="n">8</span>) +
+		  unicodeEqualIgnoreCase(cText1, cText2)
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test05codepointsring">test05_codepoints.ring<a class="anchor" href="#p-samples-test05codepointsring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test05_codepoints.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test05_codepoints.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Converting between strings and codepoints</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	cText = <span class="s">"Aé€😀"</span>
+	? <span class="s">"Text       : "</span> + cText
+	? <span class="s">"Bytes      : "</span> + len(cText)
+	? <span class="s">"Codepoints : "</span> + unicodeLength(cText)
+	? <span class="s">"Hex        : "</span> + unicodeToHex(cText)
+	? <span class="s">""</span>
+
+	aCodes = unicodeCodepoints(cText)
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cChar = unicodeChar(aCodes[x])
+		? <span class="s">"  "</span> + cChar + <span class="s">"  code: "</span> + aCodes[x] + <span class="s">"  bytes: "</span> + len(cChar)
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Build a string from codepoints</span>
+	? <span class="s">"From codepoints : "</span> + unicodeFromCodepoints([0x52, 0x69, 0x6E, 0x67, 0x20, 0x2764])
+	? <span class="s">"Code of the Euro sign : "</span> + unicodeCode(<span class="s">"€"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># Walk a string using utf8proc_iterate() (byte positions start from 1)</span>
+	nPos = <span class="n">1</span>
+	<span class="k">while</span> <span class="k">True</span>
+		aResult = utf8proc_iterate(cText, nPos)
+		<span class="k">if</span> aResult[<span class="n">2</span>] &lt;= <span class="n">0</span>
+			<span class="k">exit</span>
+		<span class="k">ok</span>
+		? <span class="s">"Position "</span> + nPos + <span class="s">" : U+"</span> + upper(hex(aResult[<span class="n">1</span>])) + <span class="s">" ("</span> + aResult[<span class="n">2</span>] + <span class="s">" bytes)"</span>
+		nPos += aResult[<span class="n">2</span>]
+	<span class="k">end</span></code></pre></div></details>
+<h3 id="p-samples-test06graphemesring">test06_graphemes.ring<a class="anchor" href="#p-samples-test06graphemesring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test06_graphemes.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test06_graphemes.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Grapheme clusters: what the user sees as one character</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aTexts = [
+		<span class="s">"Ring"</span>,
+		<span class="s">"e"</span> + unicodeChar(0x301) + <span class="s">"te"</span> + unicodeChar(0x301),
+		<span class="s">"👨‍👩‍👧‍👦"</span>,
+		<span class="s">"🇪🇬🇯🇵🇧🇷"</span>,
+		<span class="s">"👍🏽 ok"</span>,
+		<span class="s">"नमस्ते"</span>,
+		<span class="s">"한국어"</span>
+	]
+
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText = aTexts[x]
+		? <span class="s">"Text: "</span> + cText
+		? <span class="s">"  Bytes: "</span> + len(cText) + <span class="s">"  Codepoints: "</span> + unicodeLength(cText) +
+		  <span class="s">"  Graphemes: "</span> + unicodeGraphemeCount(cText)
+		aGraphemes = unicodeGraphemes(cText)
+		cLine = <span class="s">"  Parts: "</span>
+		nParts = len(aGraphemes)
+		<span class="k">for</span> y = <span class="n">1</span> <span class="k">to</span> nParts
+			cLine += <span class="s">"["</span> + aGraphemes[y] + <span class="s">"]"</span>
+		<span class="k">next</span>
+		? cLine
+		? <span class="s">"  Reversed: "</span> + unicodeReverse(cText)
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Grapheme-aware substrings</span>
+	cText = <span class="s">"🇪🇬 Egypt 🇯🇵 Japan"</span>
+	? <span class="s">"Text             : "</span> + cText
+	? <span class="s">"unicodeLeft(7)    : "</span> + unicodeLeft(cText, <span class="n">7</span>)
+	? <span class="s">"unicodeRight(5)   : "</span> + unicodeRight(cText, <span class="n">5</span>)
+	? <span class="s">"unicodeSubStr(9,1): "</span> + unicodeSubStr(cText, <span class="n">9</span>, <span class="n">1</span>)</code></pre></div></details>
+<h3 id="p-samples-test07displaywidthring">test07_display_width.ring<a class="anchor" href="#p-samples-test07displaywidthring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test07_display_width.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test07_display_width.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Display width: aligning text that contains wide (East Asian) characters and emoji</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aRows = [
+		[<span class="s">"Item"</span>,     <span class="s">"Language"</span>, <span class="s">"Price"</span>],
+		[<span class="s">"Book"</span>,     <span class="s">"English"</span>,  <span class="s">"10"</span>],
+		[<span class="s">"本"</span>,       <span class="s">"日本語"</span>,   <span class="s">"1200"</span>],
+		[<span class="s">"책"</span>,       <span class="s">"한국어"</span>,   <span class="s">"15000"</span>],
+		[<span class="s">"Café ☕"</span>,  <span class="s">"Français"</span>, <span class="s">"4"</span>],
+		[<span class="s">"Pizza 🍕"</span>, <span class="s">"Italiano"</span>, <span class="s">"8"</span>]
+	]
+
+	nCount = len(aRows)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"| "</span> + unicodePadRight(aRows[x][<span class="n">1</span>], <span class="n">10</span>) + <span class="s">" | "</span> +
+		  unicodeCenter(aRows[x][<span class="n">2</span>], <span class="n">10</span>) + <span class="s">" | "</span> +
+		  unicodePadLeft(aRows[x][<span class="n">3</span>], <span class="n">6</span>) + <span class="s">" |"</span>
+		<span class="k">if</span> x = <span class="n">1</span>
+			? <span class="s">"|"</span> + copy(<span class="s">"-"</span>, <span class="n">12</span>) + <span class="s">"|"</span> + copy(<span class="s">"-"</span>, <span class="n">12</span>) + <span class="s">"|"</span> + copy(<span class="s">"-"</span>, <span class="n">8</span>) + <span class="s">"|"</span>
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	aTexts = [<span class="s">"abc"</span>, <span class="s">"日本語"</span>, <span class="s">"😀"</span>, <span class="s">"e"</span> + unicodeChar(0x301), <span class="s">"👨‍👩‍👧"</span>]
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? unicodePadRight(aTexts[x], <span class="n">8</span>) + <span class="s">" width: "</span> + unicodeWidth(aTexts[x]) +
+		  <span class="s">"  (sum of codepoint widths: "</span> + utf8proc_strwidth(aTexts[x]) + <span class="s">")"</span>
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Truncate to a number of columns without cutting a character</span>
+	cText = <span class="s">"日本語のテキスト"</span>
+	<span class="k">for</span> nWidth = <span class="n">3</span> <span class="k">to</span> <span class="n">8</span>
+		? <span class="s">"Width "</span> + nWidth + <span class="s">" : ["</span> + unicodeTruncate(cText, nWidth) + <span class="s">"]"</span>
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test08charpropertiesring">test08_char_properties.ring<a class="anchor" href="#p-samples-test08charpropertiesring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test08_char_properties.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test08_char_properties.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Character properties from the Unicode database</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aChars = [<span class="s">"A"</span>, <span class="s">"z"</span>, <span class="s">"é"</span>, <span class="s">"5"</span>, <span class="s">"٣"</span>, <span class="s">"€"</span>, <span class="s">"+"</span>, <span class="s">"!"</span>, <span class="s">"ب"</span>, <span class="s">"日"</span>, <span class="s">"😀"</span>, <span class="s">" "</span>]
+
+	? unicodePadRight(<span class="s">"Char"</span>, <span class="n">6</span>) + unicodePadRight(<span class="s">"Code"</span>, <span class="n">10</span>) + unicodePadRight(<span class="s">"Cat"</span>, <span class="n">5</span>) +
+	  unicodePadRight(<span class="s">"Category Name"</span>, <span class="n">26</span>) + <span class="s">"Width"</span>
+	? copy(<span class="s">"-"</span>, <span class="n">54</span>)
+	nCount = len(aChars)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cChar = aChars[x]
+		? unicodePadRight(cChar, <span class="n">6</span>) + unicodePadRight(unicodeToHex(cChar), <span class="n">10</span>) +
+		  unicodePadRight(unicodeCategory(cChar), <span class="n">5</span>) +
+		  unicodePadRight(unicodeCategoryName(cChar), <span class="n">26</span>) + unicodeCharWidth(cChar)
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Classification functions accept a codepoint or a one character string</span>
+	? <span class="s">"unicodeIsLetter('ب')   : "</span> + unicodeIsLetter(<span class="s">"ب"</span>)
+	? <span class="s">"unicodeIsDigit('٣')    : "</span> + unicodeIsDigit(<span class="s">"٣"</span>)
+	? <span class="s">"unicodeIsNumber('½')   : "</span> + unicodeIsNumber(<span class="s">"½"</span>)
+	? <span class="s">"unicodeIsPunct('¿')    : "</span> + unicodeIsPunct(<span class="s">"¿"</span>)
+	? <span class="s">"unicodeIsSymbol('€')   : "</span> + unicodeIsSymbol(<span class="s">"€"</span>)
+	? <span class="s">"unicodeIsSpace(0x3000) : "</span> + unicodeIsSpace(0x3000)
+	? <span class="s">"unicodeIsUpper('Ж')    : "</span> + unicodeIsUpper(<span class="s">"Ж"</span>)
+	? <span class="s">"unicodeIsLower('ж')    : "</span> + unicodeIsLower(<span class="s">"ж"</span>)
+	? <span class="s">"unicodeIsMark(0x301)   : "</span> + unicodeIsMark(0x301)
+	? <span class="s">""</span>
+
+	<span class="c"># All the properties of one codepoint</span>
+	aInfo = unicodeCharInfo(<span class="s">"Ä"</span>)
+	nCount = len(aInfo)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? unicodePadRight(aInfo[x][<span class="n">1</span>], <span class="n">20</span>) + <span class="s">": "</span> + aInfo[x][<span class="n">2</span>]
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test09validationring">test09_validation.ring<a class="anchor" href="#p-samples-test09validationring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test09_validation.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test09_validation.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Validating UTF-8 and handling errors</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aTexts = [
+		[<span class="s">"Valid text"</span>, <span class="s">"Unicode ✓"</span>],
+		[<span class="s">"Truncated sequence"</span>, <span class="s">"abc"</span> + char(0xE2) + char(0x82)],
+		[<span class="s">"Invalid byte"</span>, <span class="s">"abc"</span> + char(0xFF) + <span class="s">"def"</span>],
+		[<span class="s">"Overlong encoding"</span>, char(0xC0) + char(0xAF)],
+		[<span class="s">"Encoded surrogate"</span>, char(0xED) + char(0xA0) + char(0x80)]
+	]
+
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText = aTexts[x][<span class="n">2</span>]
+		? unicodePadRight(aTexts[x][<span class="n">1</span>], <span class="n">20</span>) + <span class="s">": valid = "</span> + unicodeIsValid(cText) +
+		  <span class="s">"  fixed = "</span> + unicodeFixInvalid(cText)
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Functions that process text raise an error for invalid UTF-8</span>
+	<span class="k">try</span>
+		unicodeNFC(<span class="s">"abc"</span> + char(0xFF))
+	<span class="k">catch</span>
+		? <span class="s">"Error: "</span> + cCatchError
+	<span class="k">done</span>
+
+	<span class="c"># Invalid option combinations are reported too</span>
+	<span class="k">try</span>
+		utf8proc_map(<span class="s">"text"</span>, UTF8PROC_COMPOSE | UTF8PROC_DECOMPOSE)
+	<span class="k">catch</span>
+		? <span class="s">"Error: "</span> + cCatchError
+	<span class="k">done</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Error messages of the error codes</span>
+	aErrors = [UTF8PROC_ERROR_NOMEM, UTF8PROC_ERROR_OVERFLOW, UTF8PROC_ERROR_INVALIDUTF8,
+		   UTF8PROC_ERROR_NOTASSIGNED, UTF8PROC_ERROR_INVALIDOPTS]
+	nCount = len(aErrors)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">""</span> + aErrors[x] + <span class="s">" : "</span> + utf8proc_errmsg(aErrors[x])
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test10textcleanupring">test10_text_cleanup.ring<a class="anchor" href="#p-samples-test10textcleanupring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test10_text_cleanup.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test10_text_cleanup.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Cleaning text: removing accents, lumping similar characters and creating slugs</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	? <span class="s">"Strip marks : "</span> + unicodeStripMarks(<span class="s">"Crème brûlée à la française, Ångström, naïve"</span>)
+	? <span class="s">"Lump        : "</span> + unicodeLump(<span class="s">"Text ‐ with – dashes − and ‘quotes’"</span>)
+	? <span class="s">"Controls    : ["</span> + unicodeStripControls(<span class="s">"Line 1"</span> + nl + <span class="s">"Line 2"</span> + char(<span class="n">9</span>) + <span class="s">"Tab"</span> + char(<span class="n">7</span>)) + <span class="s">"]"</span>
+
+	cHidden = <span class="s">"soft"</span> + unicodeChar(0xAD) + <span class="s">"hyphen zero"</span> + unicodeChar(0x200B) + <span class="s">"width"</span>
+	cVisible = unicodeRemoveIgnorable(cHidden)
+	? <span class="s">"Ignorable   : "</span> + len(cHidden) + <span class="s">" bytes =&gt; "</span> + cVisible + <span class="s">" ("</span> + len(cVisible) + <span class="s">" bytes)"</span>
+	? <span class="s">""</span>
+
+	aTitles = [
+		<span class="s">"Hello World!"</span>,
+		<span class="s">"Crème Brûlée — Recipe #1"</span>,
+		<span class="s">"Ｒｉｎｇ Ｌａｎｇｕａｇｅ ① ② ③"</span>,
+		<span class="s">"  Ελληνικά &amp; Москва  "</span>,
+		<span class="s">"Ünïcödé   Slugs?!"</span>
+	]
+	nCount = len(aTitles)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"Slug: "</span> + unicodeSlug(aTitles[x])
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test11arabictextring">test11_arabic_text.ring<a class="anchor" href="#p-samples-test11arabictextring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test11_arabic_text.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test11_arabic_text.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic text: removing diacritics (Tashkeel) and normalizing presentation forms</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># Text with Tashkeel (the diacritics are nonspacing marks)</span>
+	cText = <span class="s">"اَلسَّلَامُ عَلَيْكُمْ"</span>
+	cPlain = unicodeStripMarks(cText)
+	? <span class="s">"Text          : "</span> + cText
+	? <span class="s">"Codepoints    : "</span> + unicodeLength(cText) + <span class="s">"  Graphemes: "</span> + unicodeGraphemeCount(cText)
+	? <span class="s">"Without marks : "</span> + cPlain
+	? <span class="s">"Codepoints    : "</span> + unicodeLength(cPlain)
+	? <span class="s">"Same words    : "</span> + unicodeEqual(cPlain, <span class="s">"السلام عليكم"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># Presentation forms (shaped letters) become the base letters using NFKC</span>
+	cShaped = unicodeFromCodepoints([0xFEE3, 0xFEAE, 0xFEA3, 0xFE92, 0xFE8E])
+	? <span class="s">"Presentation forms : "</span> + unicodeToHex(cShaped)
+	? <span class="s">"After NFKC         : "</span> + unicodeToHex(unicodeNFKC(cShaped))
+	? <span class="s">""</span>
+
+	<span class="c"># Arabic-Indic digits are decimal digits</span>
+	cDigits = <span class="s">"٠١٢٣٤٥٦٧٨٩"</span>
+	aCodes = unicodeCodepoints(cDigits)
+	cWestern = <span class="s">""</span>
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> unicodeIsDigit(aCodes[x])
+			cWestern += (aCodes[x] - 0x660)
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	? <span class="s">"Arabic-Indic digits : "</span> + cDigits + <span class="s">" =&gt; "</span> + cWestern
+	? <span class="s">"Category of Beh     : "</span> + unicodeCategoryName(<span class="s">"ب"</span>)
+	? <span class="s">"Arabic letter (AL)  : "</span> + (unicodeCharInfo(<span class="s">"ب"</span>)[:bidiclass] = UTF8PROC_BIDI_CLASS_AL)</code></pre></div></details>
+<h3 id="p-samples-test12unicodestringclassring">test12_unicodestring_class.ring<a class="anchor" href="#p-samples-test12unicodestringclassring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test12_unicodestring_class.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test12_unicodestring_class.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># The UnicodeString class: chain transformations on a string</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"Crème Brûlée 🍮 Recipe"</span>)
+
+	? <span class="s">"Value      : "</span> + oText.<span class="f">value</span>()
+	? <span class="s">"Bytes      : "</span> + oText.<span class="f">byteCount</span>()
+	? <span class="s">"Codepoints : "</span> + oText.<span class="f">codepointCount</span>()
+	? <span class="s">"Graphemes  : "</span> + oText.<span class="f">graphemeCount</span>()
+	? <span class="s">"Width      : "</span> + oText.<span class="f">width</span>()
+	? <span class="s">"Valid      : "</span> + oText.<span class="f">isValid</span>()
+	? <span class="s">"Grapheme 14: "</span> + oText.<span class="f">graphemeAt</span>(<span class="n">14</span>)
+	? <span class="s">"SubString  : "</span> + oText.<span class="f">subString</span>(<span class="n">7</span>, <span class="n">6</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># Transformations change the text and return the object</span>
+	? <span class="s">"Upper      : "</span> + oText.<span class="f">toUpper</span>().<span class="f">value</span>()
+	? <span class="s">"Title      : "</span> + oText.<span class="f">toTitle</span>().<span class="f">value</span>()
+	? <span class="s">"No marks   : "</span> + oText.<span class="f">stripMarks</span>().<span class="f">value</span>()
+	? <span class="s">"Slug       : "</span> + oText.<span class="f">toSlug</span>().<span class="f">value</span>()
+	? <span class="s">""</span>
+
+	oName = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"ﬁnal ＲＥＰＯＲＴ"</span>)
+	? <span class="s">"Equals 'final report' (ignore case) : "</span> + oName.<span class="f">equalsIgnoreCase</span>(<span class="s">"final report"</span>)
+	? <span class="s">"NFKC + lower : "</span> + oName.<span class="f">toNFKC</span>().<span class="f">toLower</span>().<span class="f">value</span>()
+	? <span class="s">""</span>
+
+	oCell = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"日本語テキスト"</span>)
+	? <span class="s">"["</span> + oCell.<span class="f">truncate</span>(<span class="n">8</span>).<span class="f">padRight</span>(<span class="n">10</span>).<span class="f">value</span>() + <span class="s">"]"</span></code></pre></div></details>
+<h3 id="p-samples-test13lowlevelapiring">test13_low_level_api.ring<a class="anchor" href="#p-samples-test13lowlevelapiring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test13_low_level_api.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test13_low_level_api.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># The utf8proc functions: map options, decomposition and grapheme breaks</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># utf8proc_map() accepts any combination of the UTF8PROC_* options</span>
+	cText = <span class="s">"Ｈéllo"</span> + nl + <span class="s">"Wörld ﬁ"</span>
+	? utf8proc_map(cText, UTF8PROC_COMPOSE | UTF8PROC_COMPAT)
+	? utf8proc_map(cText, UTF8PROC_COMPOSE | UTF8PROC_COMPAT | UTF8PROC_CASEFOLD | UTF8PROC_STRIPMARK)
+	? utf8proc_map(cText, UTF8PROC_COMPOSE | UTF8PROC_STRIPCC)
+	? <span class="s">""</span>
+
+	<span class="c"># Decompose one codepoint</span>
+	aCodes = utf8proc_decompose_char(0x1E09, UTF8PROC_DECOMPOSE)
+	? <span class="s">"U+1E09 decomposes to: "</span> + unicodeToHex(unicodeFromCodepoints(aCodes))
+	aCodes = utf8proc_decompose_char(0xFB01, UTF8PROC_DECOMPOSE | UTF8PROC_COMPAT)
+	? <span class="s">"U+FB01 decomposes to: "</span> + unicodeToHex(unicodeFromCodepoints(aCodes))
+	? <span class="s">""</span>
+
+	<span class="c"># Find the grapheme breaks using utf8proc_grapheme_break_stateful()</span>
+	cFlags = <span class="s">"🇪🇬🇯🇵"</span>
+	aCodes = unicodeCodepoints(cFlags)
+	nState = <span class="n">0</span>
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">2</span> <span class="k">to</span> nCount
+		aResult = utf8proc_grapheme_break_stateful(aCodes[x-<span class="n">1</span>], aCodes[x], nState)
+		nState = aResult[<span class="n">2</span>]
+		? <span class="s">"Break between codepoint "</span> + (x-<span class="n">1</span>) + <span class="s">" and "</span> + x + <span class="s">" : "</span> + aResult[<span class="n">1</span>]
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Codepoint functions</span>
+	? <span class="s">"utf8proc_codepoint_valid(0xD800)    : "</span> + utf8proc_codepoint_valid(0xD800)
+	? <span class="s">"utf8proc_codepoint_valid(0x1F600)   : "</span> + utf8proc_codepoint_valid(0x1F600)
+	? <span class="s">"utf8proc_charwidth(0x4E00)          : "</span> + utf8proc_charwidth(0x4E00)
+	? <span class="s">"utf8proc_charwidth_ambiguous(0xB1)  : "</span> + utf8proc_charwidth_ambiguous(0xB1)
+	? <span class="s">"utf8proc_category_string(0x20AC)    : "</span> + utf8proc_category_string(0x20AC)
+	? <span class="s">"utf8proc_grapheme_break(0x61, 0x301): "</span> + utf8proc_grapheme_break(0x61, 0x301)</code></pre></div></details>
+<h3 id="p-samples-test14searchring">test14_search.ring<a class="anchor" href="#p-samples-test14searchring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test14_search.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test14_search.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Search that ignores case, accents and width differences</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aItems = [
+		<span class="s">"Café Latte"</span>,
+		<span class="s">"CAFE MOCHA"</span>,
+		<span class="s">"Crème Brûlée"</span>,
+		<span class="s">"Iced Coffee"</span>,
+		<span class="s">"Ｃａｆé Americano"</span>,
+		<span class="s">"Green Tea"</span>,
+		<span class="s">"Brulee Cake"</span>
+	]
+
+	<span class="c"># Build the search keys once (case folded, without accents, NFKC)</span>
+	aKeys = []
+	nCount = len(aItems)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		aKeys + unicodeSearchKey(aItems[x])
+	<span class="k">next</span>
+
+	aQueries = [<span class="s">"cafe"</span>, <span class="s">"brûlée"</span>, <span class="s">"CRÈME"</span>, <span class="s">"tea"</span>]
+	nQueries = len(aQueries)
+	<span class="k">for</span> nQuery = <span class="n">1</span> <span class="k">to</span> nQueries
+		cKey = unicodeSearchKey(aQueries[nQuery])
+		? <span class="s">"Search: "</span> + aQueries[nQuery]
+		<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+			<span class="k">if</span> substr(aKeys[x], cKey) &gt; <span class="n">0</span>
+				? <span class="s">"   "</span> + aItems[x]
+			<span class="k">ok</span>
+		<span class="k">next</span>
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test15unittestsring">test15_unit_tests.ring<a class="anchor" href="#p-samples-test15unittestsring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test15_unit_tests.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test15_unit_tests.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Unit tests for the extension and the library</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+nTestsPassed = <span class="n">0</span>
+nTestsFailed = <span class="n">0</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	cE = unicodeChar(0xE9)
+	cCombined = <span class="s">"e"</span> + unicodeChar(0x301)
+	cFamily = <span class="s">"👨‍👩‍👧"</span>
+	cInvalid = <span class="s">"a"</span> + char(0xFF)
+
+	? <span class="s">"Extension functions"</span>
+	check(<span class="s">"utf8proc_version"</span>, utf8proc_version() = <span class="s">"2.12.0"</span>)
+	check(<span class="s">"utf8proc_unicode_version"</span>, len(utf8proc_unicode_version()) &gt; <span class="n">0</span>)
+	check(<span class="s">"utf8proc_NFC"</span>, utf8proc_NFC(cCombined) = cE)
+	check(<span class="s">"utf8proc_NFD"</span>, utf8proc_NFD(cE) = cCombined)
+	check(<span class="s">"utf8proc_NFKC"</span>, utf8proc_NFKC(<span class="s">"ﬁ²"</span>) = <span class="s">"fi2"</span>)
+	check(<span class="s">"utf8proc_NFKD"</span>, utf8proc_NFKD(<span class="s">"①"</span>) = <span class="s">"1"</span>)
+	check(<span class="s">"utf8proc_NFKC_Casefold"</span>, utf8proc_NFKC_Casefold(<span class="s">"ＡＢ Straße"</span>) = <span class="s">"ab strasse"</span>)
+	check(<span class="s">"utf8proc_NFC keeps char(0)"</span>, utf8proc_NFC(<span class="s">"a"</span> + char(<span class="n">0</span>) + <span class="s">"b"</span>) = <span class="s">"a"</span> + char(<span class="n">0</span>) + <span class="s">"b"</span>)
+	check(<span class="s">"utf8proc_NFC empty string"</span>, utf8proc_NFC(<span class="s">""</span>) = <span class="s">""</span>)
+	check(<span class="s">"utf8proc_map casefold"</span>, utf8proc_map(<span class="s">"ÀB"</span>, UTF8PROC_COMPOSE | UTF8PROC_CASEFOLD) = <span class="s">"àb"</span>)
+	check(<span class="s">"utf8proc_encode_char"</span>, utf8proc_encode_char(0x1F600) = <span class="s">"😀"</span>)
+	check(<span class="s">"utf8proc_iterate"</span>, listEqual(utf8proc_iterate(<span class="s">"a€"</span>, <span class="n">2</span>), [0x20AC, <span class="n">3</span>]))
+	check(<span class="s">"utf8proc_iterate end"</span>, listEqual(utf8proc_iterate(<span class="s">"a"</span>, <span class="n">2</span>), [-<span class="n">1</span>, <span class="n">0</span>]))
+	check(<span class="s">"utf8proc_iterate invalid"</span>, utf8proc_iterate(cInvalid, <span class="n">2</span>)[<span class="n">2</span>] = UTF8PROC_ERROR_INVALIDUTF8)
+	check(<span class="s">"utf8proc_codepoints"</span>, listEqual(utf8proc_codepoints(<span class="s">"aé€"</span>), [<span class="n">97</span>, <span class="n">233</span>, <span class="n">8364</span>]))
+	check(<span class="s">"utf8proc_fromcodepoints"</span>, utf8proc_fromcodepoints([<span class="n">97</span>, <span class="n">233</span>, <span class="n">8364</span>]) = <span class="s">"aé€"</span>)
+	check(<span class="s">"utf8proc_length"</span>, utf8proc_length(<span class="s">"aé€😀"</span>) = <span class="n">4</span>)
+	check(<span class="s">"utf8proc_isvalid"</span>, utf8proc_isvalid(<span class="s">"aé"</span>) <span class="k">and</span> ! utf8proc_isvalid(cInvalid))
+	check(<span class="s">"utf8proc_strwidth"</span>, utf8proc_strwidth(<span class="s">"日本ab"</span>) = <span class="n">6</span>)
+	check(<span class="s">"utf8proc_graphemes"</span>, listEqual(utf8proc_graphemes(cCombined + <span class="s">"x"</span> + cFamily), [cCombined, <span class="s">"x"</span>, cFamily]))
+	check(<span class="s">"utf8proc_graphemecount"</span>, utf8proc_graphemecount(<span class="s">"🇪🇬🇯🇵"</span>) = <span class="n">2</span>)
+	check(<span class="s">"utf8proc_upperstring"</span>, utf8proc_upperstring(<span class="s">"éa ж"</span>) = <span class="s">"ÉA Ж"</span>)
+	check(<span class="s">"utf8proc_lowerstring"</span>, utf8proc_lowerstring(<span class="s">"ÉA Ж"</span>) = <span class="s">"éa ж"</span>)
+	check(<span class="s">"utf8proc_titlestring"</span>, utf8proc_titlestring(<span class="s">"hello wORLD don't"</span>) = <span class="s">"Hello World Don't"</span>)
+	check(<span class="s">"utf8proc_get_property"</span>, utf8proc_get_property(<span class="n">65</span>)[:categorystring] = <span class="s">"Lu"</span>)
+	check(<span class="s">"utf8proc_decompose_char"</span>, listEqual(utf8proc_decompose_char(0xE9, UTF8PROC_DECOMPOSE), [0x65, 0x301]))
+	check(<span class="s">"utf8proc_grapheme_break_stateful"</span>, utf8proc_grapheme_break_stateful(0x61, 0x62, <span class="n">0</span>)[<span class="n">1</span>] = <span class="n">1</span>)
+	check(<span class="s">"utf8proc_category"</span>, utf8proc_category(0x41) = UTF8PROC_CATEGORY_LU)
+	check(<span class="s">"utf8proc_tolower"</span>, utf8proc_tolower(0x41) = 0x61)
+	check(<span class="s">"utf8proc_charwidth"</span>, utf8proc_charwidth(0x4E00) = <span class="n">2</span>)
+	check(<span class="s">"utf8proc_titlestring apostrophes"</span>, utf8proc_titlestring(<span class="s">"'hello' o'neil don’t"</span>) = <span class="s">"'Hello' O'neil Don’t"</span>)
+	check(<span class="s">"utf8proc_codepoint_valid out of range"</span>, ! utf8proc_codepoint_valid(-<span class="n">1</span>) <span class="k">and</span> ! utf8proc_codepoint_valid(0x110000))
+	check(<span class="s">"utf8proc_displaywidth"</span>, utf8proc_displaywidth(<span class="s">"日本"</span> + cFamily + cCombined) = <span class="n">7</span>)
+	check(<span class="s">"utf8proc_displaywidth flags"</span>, utf8proc_displaywidth(<span class="s">"🇪🇬🇯🇵"</span>) = <span class="n">4</span>)
+	check(<span class="s">"utf8proc_displaywidth emoji selector"</span>, utf8proc_displaywidth(<span class="s">"❤"</span> + unicodeChar(0xFE0F)) = <span class="n">2</span>)
+	check(<span class="s">"utf8proc_truncatewidth"</span>, utf8proc_truncatewidth(<span class="s">"a日本"</span>, <span class="n">2</span>) = <span class="s">"a"</span>)
+	check(<span class="s">"utf8proc_words"</span>, listEqual(utf8proc_words(<span class="s">"Don't stop, l'été 42!"</span>), [<span class="s">"Don't"</span>, <span class="s">"stop"</span>, <span class="s">"l'été"</span>, <span class="s">"42"</span>]))
+	check(<span class="s">"utf8proc_words trailing apostrophe"</span>, listEqual(utf8proc_words(<span class="s">"dogs' toys"</span>), [<span class="s">"dogs"</span>, <span class="s">"toys"</span>]))
+	check(<span class="s">"utf8proc_wrap spaces"</span>, listEqual(utf8proc_wrap(<span class="s">"aa bb cc dd"</span>, <span class="n">5</span>), [<span class="s">"aa bb"</span>, <span class="s">"cc dd"</span>]))
+	check(<span class="s">"utf8proc_wrap wide"</span>, listEqual(utf8proc_wrap(<span class="s">"日本語の"</span>, <span class="n">4</span>), [<span class="s">"日本"</span>, <span class="s">"語の"</span>]))
+	check(<span class="s">"utf8proc_wrap closing punctuation"</span>, listEqual(utf8proc_wrap(<span class="s">"日本語。"</span>, <span class="n">6</span>), [<span class="s">"日本"</span>, <span class="s">"語。"</span>]))
+	check(<span class="s">"utf8proc_wrap opening bracket"</span>, listEqual(utf8proc_wrap(<span class="s">"日本「語」"</span>, <span class="n">6</span>), [<span class="s">"日本"</span>, <span class="s">"「語」"</span>]))
+	check(<span class="s">"utf8proc_wrap long word"</span>,listEqual(utf8proc_wrap(<span class="s">"abcdefg"</span>, <span class="n">3</span>), [<span class="s">"abc"</span>, <span class="s">"def"</span>, <span class="s">"g"</span>]))
+	check(<span class="s">"utf8proc_wrap line breaks"</span>, listEqual(utf8proc_wrap(<span class="s">"a"</span> + nl + nl + <span class="s">"b"</span>, <span class="n">5</span>), [<span class="s">"a"</span>, <span class="s">""</span>, <span class="s">"b"</span>]))
+	check(<span class="s">"utf8proc_wrap empty"</span>, listEqual(utf8proc_wrap(<span class="s">""</span>, <span class="n">5</span>), [<span class="s">""</span>]))
+	check(<span class="s">"utf8proc_trim"</span>, utf8proc_trim(unicodeChar(0x3000) + <span class="s">" "</span> + char(<span class="n">9</span>) + <span class="s">"ab c"</span> + unicodeChar(0xA0) + nl) = <span class="s">"ab c"</span>)
+	check(<span class="s">"utf8proc_trimleft/trimright"</span>, utf8proc_trimleft(<span class="s">"  a  "</span>) = <span class="s">"a  "</span> <span class="k">and</span> utf8proc_trimright(<span class="s">"  a  "</span>) = <span class="s">"  a"</span>)
+	check(<span class="s">"utf8proc_trim only spaces"</span>, utf8proc_trim(<span class="s">"  "</span> + nl) = <span class="s">""</span> <span class="k">and</span> utf8proc_trim(<span class="s">""</span>) = <span class="s">""</span>)
+	check(<span class="s">"utf8proc_trim keeps a space with a mark"</span>, utf8proc_trim(<span class="s">" "</span> + unicodeChar(0x301) + <span class="s">"x"</span>) = <span class="s">" "</span> + unicodeChar(0x301) + <span class="s">"x"</span>)
+	check(<span class="s">"utf8proc_find"</span>, utf8proc_find(cFamily + <span class="s">" and 🇪🇬"</span>, <span class="s">"🇪🇬"</span>) = <span class="n">7</span> <span class="k">and</span> utf8proc_find(<span class="s">"abc"</span>, <span class="s">"x"</span>) = <span class="n">0</span> <span class="k">and</span> utf8proc_find(<span class="s">"abc"</span>, <span class="s">""</span>) = <span class="n">0</span>)
+	check(<span class="s">"utf8proc_find whole clusters"</span>, utf8proc_find(cCombined, <span class="s">"e"</span>) = <span class="n">0</span> <span class="k">and</span> utf8proc_find(cFamily, <span class="s">"👩"</span>) = <span class="n">0</span>)
+	check(<span class="s">"utf8proc_replace"</span>, utf8proc_replace(<span class="s">"a-b-c"</span>, <span class="s">"-"</span>, <span class="s">"+"</span>) = <span class="s">"a+b+c"</span> <span class="k">and</span> utf8proc_replace(<span class="s">"aaa"</span>, <span class="s">"aa"</span>, <span class="s">"b"</span>) = <span class="s">"ba"</span>)
+	check(<span class="s">"utf8proc_replace whole clusters"</span>, utf8proc_replace(cCombined + <span class="s">"e"</span>, <span class="s">"e"</span>, <span class="s">"E"</span>) = cCombined + <span class="s">"E"</span>)
+	check(<span class="s">"utf8proc_replace char(0)"</span>, utf8proc_replace(<span class="s">"a"</span> + char(<span class="n">0</span>) + <span class="s">"b"</span>, char(<span class="n">0</span>), <span class="s">"-"</span>) = <span class="s">"a-b"</span>)
+	check(<span class="s">"utf8proc_replace empty old"</span>, utf8proc_replace(<span class="s">"abc"</span>, <span class="s">""</span>, <span class="s">"x"</span>) = <span class="s">"abc"</span>)
+	check(<span class="s">"utf8proc_replaceinvalid"</span>, utf8proc_replaceinvalid(<span class="s">"a"</span> + char(0xFF) + <span class="s">"b"</span>) = <span class="s">"a"</span> + unicodeChar(0xFFFD) + <span class="s">"b"</span>)
+
+	? <span class="s">"Errors"</span>
+	check(<span class="s">"Invalid UTF-8 raises an error"</span>, raisesError(<span class="s">'utf8proc_NFC("a" + char(0xFF))'</span>))
+	check(<span class="s">"Invalid options raise an error"</span>, raisesError(<span class="s">'utf8proc_map("text", UTF8PROC_COMPOSE | UTF8PROC_DECOMPOSE)'</span>))
+	check(<span class="s">"Invalid codepoint raises an error"</span>, raisesError(<span class="s">"utf8proc_encode_char(0xD800)"</span>))
+	check(<span class="s">"Bad parameter type raises an error"</span>, raisesError(<span class="s">"utf8proc_length(10)"</span>))
+	check(<span class="s">"Codepoint out of range raises an error"</span>, raisesError(<span class="s">"utf8proc_tolower(100000000000000000000)"</span>))
+	check(<span class="s">"Negative codepoint raises an error"</span>, raisesError(<span class="s">"utf8proc_category(-5)"</span>))
+	check(<span class="s">"Find in invalid UTF-8 raises an error"</span>, raisesError(<span class="s">'utf8proc_find("a" + char(0xFF), "a")'</span>))
+	check(<span class="s">"Wrap width less than 1 raises an error"</span>, raisesError(<span class="s">'utf8proc_wrap("text", 0)'</span>))
+
+	? <span class="s">"Library functions"</span>
+	check(<span class="s">"unicodeEqual"</span>, unicodeEqual(cE, cCombined))
+	check(<span class="s">"unicodeEqualIgnoreCase"</span>, unicodeEqualIgnoreCase(<span class="s">"ΣΟΦΙΑ"</span>, <span class="s">"σοφια"</span>))
+	check(<span class="s">"unicodeNormalize"</span>, unicodeNormalize(cCombined, <span class="s">"nfc"</span>) = cE)
+	check(<span class="s">"unicodeIsNormalized"</span>, unicodeIsNormalized(cE, UNICODE_NFC) <span class="k">and</span> ! unicodeIsNormalized(cE, UNICODE_NFD))
+	check(<span class="s">"unicodeCaseFold"</span>, unicodeCaseFold(<span class="s">"Straße"</span>) = <span class="s">"strasse"</span>)
+	check(<span class="s">"unicodeStripMarks"</span>, unicodeStripMarks(<span class="s">"Crème Brûlée"</span>) = <span class="s">"Creme Brulee"</span>)
+	check(<span class="s">"unicodeSlug"</span>, unicodeSlug(<span class="s">"  Crème Brûlée — #1! "</span>) = <span class="s">"creme-brulee-1"</span>)
+	check(<span class="s">"unicodeFixInvalid"</span>, unicodeFixInvalid(cInvalid) = <span class="s">"a"</span> + unicodeChar(UNICODE_REPLACEMENTCHAR))
+	check(<span class="s">"unicodeWidth"</span>, unicodeWidth(<span class="s">"日本"</span> + cFamily + cCombined) = <span class="n">7</span>)
+	check(<span class="s">"unicodeTruncate"</span>, unicodeTruncate(<span class="s">"日本語"</span>, <span class="n">5</span>) = <span class="s">"日本"</span>)
+	check(<span class="s">"unicodePadRight"</span>, unicodePadRight(<span class="s">"日本"</span>, <span class="n">6</span>) = <span class="s">"日本  "</span>)
+	check(<span class="s">"unicodePadLeft"</span>, unicodePadLeft(<span class="s">"é"</span>, <span class="n">3</span>) = <span class="s">"  é"</span>)
+	check(<span class="s">"unicodeCenter"</span>, unicodeCenter(<span class="s">"ab"</span>, <span class="n">5</span>) = <span class="s">" ab  "</span>)
+	check(<span class="s">"unicodeReverse"</span>, unicodeReverse(<span class="s">"a"</span> + cCombined + cFamily) = cFamily + cCombined + <span class="s">"a"</span>)
+	check(<span class="s">"unicodeSubStr"</span>, unicodeSubStr(<span class="s">"🇪🇬a🇯🇵b"</span>, <span class="n">2</span>, <span class="n">2</span>) = <span class="s">"a🇯🇵"</span>)
+	check(<span class="s">"unicodeLeft"</span>, unicodeLeft(<span class="s">"日本語"</span>, <span class="n">2</span>) = <span class="s">"日本"</span>)
+	check(<span class="s">"unicodeRight"</span>, unicodeRight(<span class="s">"日本語"</span>, <span class="n">5</span>) = <span class="s">"日本語"</span>)
+	check(<span class="s">"unicodeCode"</span>, unicodeCode(<span class="s">"€"</span>) = 0x20AC)
+	check(<span class="s">"unicodeToHex"</span>, unicodeToHex(<span class="s">"Aé"</span>) = <span class="s">"U+0041 U+00E9"</span>)
+	check(<span class="s">"unicodeCategory"</span>, unicodeCategory(<span class="s">"ب"</span>) = <span class="s">"Lo"</span>)
+	check(<span class="s">"unicodeCategoryName"</span>, unicodeCategoryName(0x30) = <span class="s">"Number, decimal digit"</span>)
+	check(<span class="s">"unicodeIsLetter"</span>, unicodeIsLetter(<span class="s">"ж"</span>) <span class="k">and</span> ! unicodeIsLetter(<span class="s">"1"</span>))
+	check(<span class="s">"unicodeIsSpace"</span>, unicodeIsSpace(nl) <span class="k">and</span> unicodeIsSpace(0x3000) <span class="k">and</span> ! unicodeIsSpace(<span class="s">"a"</span>))
+	check(<span class="s">"unicodeIsUpper/IsLower"</span>, unicodeIsUpper(<span class="s">"Ж"</span>) <span class="k">and</span> unicodeIsLower(<span class="s">"ж"</span>))
+	check(<span class="s">"unicodeSlug apostrophes"</span>, unicodeSlug(<span class="s">"Don't Stop"</span>) = <span class="s">"dont-stop"</span>)
+	check(<span class="s">"unicodeWordCount"</span>, unicodeWordCount(<span class="s">"one, two; three"</span>) = <span class="n">3</span>)
+	check(<span class="s">"unicodeWrapText"</span>, unicodeWrapText(<span class="s">"aa bb cc"</span>, <span class="n">5</span>) = <span class="s">"aa bb"</span> + nl + <span class="s">"cc"</span>)
+	check(<span class="s">"unicodeSearchKey"</span>, unicodeSearchKey(<span class="s">"Ｃａｆé"</span>) = <span class="s">"cafe"</span>)
+	check(<span class="s">"unicodeSearch"</span>, unicodeSearch(<span class="s">"Crème Brûlée"</span>, <span class="s">"BRULEE"</span>) <span class="k">and</span> ! unicodeSearch(<span class="s">"abc"</span>, <span class="s">"x"</span>))
+	check(<span class="s">"unicodeCompare"</span>, unicodeCompare(<span class="s">"École"</span>, <span class="s">"ecole"</span>) = <span class="n">0</span> <span class="k">and</span> unicodeCompare(<span class="s">"a"</span>, <span class="s">"B"</span>) = -<span class="n">1</span> <span class="k">and</span> unicodeCompare(<span class="s">"b"</span>, <span class="s">"A"</span>) = <span class="n">1</span>)
+	check(<span class="s">"unicodeSort"</span>, listEqual(unicodeSort([<span class="s">"b"</span>, <span class="s">"É"</span>, <span class="s">"a"</span>, <span class="s">"C"</span>]), [<span class="s">"a"</span>, <span class="s">"b"</span>, <span class="s">"C"</span>, <span class="s">"É"</span>]))
+
+	? <span class="s">"UnicodeString class"</span>
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"Crème Brûlée"</span>)
+	check(<span class="s">"value"</span>, oText.<span class="f">value</span>() = <span class="s">"Crème Brûlée"</span>)
+	check(<span class="s">"codepointCount"</span>, oText.<span class="f">codepointCount</span>() = <span class="n">12</span>)
+	check(<span class="s">"graphemeAt"</span>, oText.<span class="f">graphemeAt</span>(<span class="n">3</span>) = <span class="s">"è"</span>)
+	check(<span class="s">"chaining"</span>, oText.<span class="f">stripMarks</span>().<span class="f">toUpper</span>().<span class="f">value</span>() = <span class="s">"CREME BRULEE"</span>)
+	check(<span class="s">"object keeps the result"</span>, oText.<span class="f">value</span>() = <span class="s">"CREME BRULEE"</span>)
+	check(<span class="s">"equalsIgnoreCase"</span>, oText.<span class="f">equalsIgnoreCase</span>(<span class="s">"creme brulee"</span>))
+	check(<span class="s">"contains"</span>, oText.<span class="f">contains</span>(<span class="s">"brulee"</span>))
+	check(<span class="s">"compare"</span>, oText.<span class="f">compare</span>(<span class="s">"creme brulee"</span>) = <span class="n">0</span>)
+	check(<span class="s">"words"</span>, listEqual(oText.<span class="f">words</span>(), [<span class="s">"CREME"</span>, <span class="s">"BRULEE"</span>]) <span class="k">and</span> oText.<span class="f">wordCount</span>() = <span class="n">2</span>)
+	check(<span class="s">"wrap"</span>, listEqual(oText.<span class="f">wrap</span>(<span class="n">6</span>), [<span class="s">"CREME"</span>, <span class="s">"BRULEE"</span>]))
+	oSpaces = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"  a-b  "</span>)
+	check(<span class="s">"trimSpaces and replaceText"</span>, oSpaces.<span class="f">trimSpaces</span>().<span class="f">replaceText</span>(<span class="s">"-"</span>, <span class="s">"+"</span>).<span class="f">value</span>() = <span class="s">"a+b"</span> <span class="k">and</span> oSpaces.<span class="f">findText</span>(<span class="s">"b"</span>) = <span class="n">3</span>)
+	oEmpty = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">""</span>)
+	check(<span class="s">"isEmpty"</span>, oEmpty.<span class="f">isEmpty</span>())
+
+	? <span class="s">""</span>
+	? <span class="s">"Passed: "</span> + nTestsPassed + <span class="s">"  Failed: "</span> + nTestsFailed
+
+<span class="k">func</span> <span class="f">check</span> cName, lResult
+	<span class="k">if</span> lResult
+		nTestsPassed++
+		? <span class="s">"  [PASS] "</span> + cName
+	<span class="k">else</span>
+		nTestsFailed++
+		? <span class="s">"  [FAIL] "</span> + cName
+	<span class="k">ok</span>
+
+<span class="k">func</span> <span class="f">listEqual</span> aList1, aList2
+	nSize = len(aList1)
+	<span class="k">if</span> nSize != len(aList2)
+		<span class="k">return</span> <span class="k">False</span>
+	<span class="k">ok</span>
+	<span class="k">for</span> nItem = <span class="n">1</span> <span class="k">to</span> nSize
+		<span class="k">if</span> aList1[nItem] != aList2[nItem]
+			<span class="k">return</span> <span class="k">False</span>
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">return</span> <span class="k">True</span>
+
+<span class="k">func</span> <span class="f">raisesError</span> cCode
+	<span class="c"># eval() is used because a "call" instruction that runs different functions can call the wrong one</span>
+	<span class="k">try</span>
+		eval(cCode)
+	<span class="k">catch</span>
+		<span class="k">return</span> <span class="k">True</span>
+	<span class="k">done</span>
+	<span class="k">return</span> <span class="k">False</span></code></pre></div></details>
+<h3 id="p-samples-test16wordsandwrapring">test16_words_and_wrap.ring<a class="anchor" href="#p-samples-test16wordsandwrapring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test16_words_and_wrap.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test16_words_and_wrap.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Words and line wrapping by display width</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># Words are runs of letters, marks and numbers (an apostrophe inside a word is kept)</span>
+	cText = <span class="s">"Don't stop: l'été, 2026 — naïve café!"</span>
+	aWords = unicodeWords(cText)
+	? <span class="s">"Text  : "</span> + cText
+	? <span class="s">"Words : "</span> + unicodeWordCount(cText)
+	nCount = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"   "</span> + x + <span class="s">" : "</span> + aWords[x]
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Wrap text to a number of columns</span>
+	cText = <span class="s">"Unicode text processing in Ring: normalization, case mapping, "</span> +
+		<span class="s">"grapheme clusters and display width for terminals."</span>
+	showBox(cText, <span class="n">24</span>)
+
+	<span class="c"># East Asian text has no spaces: lines break between the wide characters</span>
+	showBox(<span class="s">"日本語のテキストは、スペースがなくても折り返すことができます。"</span>, <span class="n">20</span>)
+
+	<span class="c"># Mixed text, emoji and explicit line breaks</span>
+	showBox(<span class="s">"Emoji 👨‍👩‍👧 and flags 🇪🇬🇯🇵 keep their width."</span> + nl + <span class="s">"Second paragraph."</span>, <span class="n">16</span>)
+
+	<span class="c"># A word longer than the line is split between characters</span>
+	showBox(<span class="s">"Supercalifragilisticexpialidocious"</span>, <span class="n">12</span>)
+
+	<span class="c"># unicodeWrapText() returns one string</span>
+	? unicodeWrapText(<span class="s">"Short lines from a long sentence of words."</span>, <span class="n">15</span>)
+
+<span class="k">func</span> <span class="f">showBox</span> cText, nWidth
+	aLines = unicodeWrap(cText, nWidth)
+	? <span class="s">"+"</span> + copy(<span class="s">"-"</span>, nWidth + <span class="n">2</span>) + <span class="s">"+"</span>
+	nCount = len(aLines)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"| "</span> + unicodePadRight(aLines[x], nWidth) + <span class="s">" |"</span>
+	<span class="k">next</span>
+	? <span class="s">"+"</span> + copy(<span class="s">"-"</span>, nWidth + <span class="n">2</span>) + <span class="s">"+"</span>
+	? <span class="s">""</span></code></pre></div></details>
+<h3 id="p-samples-test17sortandsearchring">test17_sort_and_search.ring<a class="anchor" href="#p-samples-test17sortandsearchring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test17_sort_and_search.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test17_sort_and_search.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Sorting and searching that ignore case, accents and width differences</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aNames = [<span class="s">"zebra"</span>, <span class="s">"Éclair"</span>, <span class="s">"apple"</span>, <span class="s">"Ünïcode"</span>, <span class="s">"banana"</span>, <span class="s">"éclair"</span>, <span class="s">"Apple"</span>, <span class="s">"ＡＢＣ"</span>, <span class="s">"Ångström"</span>, <span class="s">"cherry"</span>]
+
+	<span class="c"># The Ring sort() function compares bytes: upper case before lower case, accents at the end</span>
+	? <span class="s">"sort()        : "</span> + joinList(sort(aNames))
+
+	<span class="c"># unicodeSort() compares the search keys (case folded, without marks, NFKC)</span>
+	? <span class="s">"unicodeSort() : "</span> + joinList(unicodeSort(aNames))
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeCompare() returns -1, 0 or 1</span>
+	aPairs = [[<span class="s">"École"</span>, <span class="s">"ecole"</span>], [<span class="s">"apple"</span>, <span class="s">"Banana"</span>], [<span class="s">"Zoë"</span>, <span class="s">"zoe"</span>], [<span class="s">"b"</span>, <span class="s">"A"</span>]]
+	nCount = len(aPairs)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"unicodeCompare("</span> + aPairs[x][<span class="n">1</span>] + <span class="s">", "</span> + aPairs[x][<span class="n">2</span>] + <span class="s">") = "</span> +
+		  unicodeCompare(aPairs[x][<span class="n">1</span>], aPairs[x][<span class="n">2</span>])
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeSearch() finds text ignoring case, accents and width</span>
+	cText = <span class="s">"Crème Brûlée and Café au lait at the ＣＡＦＥ"</span>
+	aQueries = [<span class="s">"BRULEE"</span>, <span class="s">"cafe"</span>, <span class="s">"creme"</span>, <span class="s">"tea"</span>]
+	nCount = len(aQueries)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"Search '"</span> + aQueries[x] + <span class="s">"' : "</span> + unicodeSearch(cText, aQueries[x])
+	<span class="k">next</span>
+	? <span class="s">"Search key : "</span> + unicodeSearchKey(cText)
+	? <span class="s">""</span>
+
+	<span class="c"># The UnicodeString class</span>
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"Ångström units"</span>)
+	? <span class="s">"contains('ANGSTROM') : "</span> + oText.<span class="f">contains</span>(<span class="s">"ANGSTROM"</span>)
+	? <span class="s">"compare('angstrom units') : "</span> + oText.<span class="f">compare</span>(<span class="s">"angstrom units"</span>)
+
+<span class="k">func</span> <span class="f">joinList</span> aList
+	cResult = <span class="s">""</span>
+	nCount = len(aList)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> x &gt; <span class="n">1</span>
+			cResult += <span class="s">", "</span>
+		<span class="k">ok</span>
+		cResult += aList[x]
+	<span class="k">next</span>
+	<span class="k">return</span> cResult</code></pre></div></details>
+<h3 id="p-samples-test18trimfindreplacering">test18_trim_find_replace.ring<a class="anchor" href="#p-samples-test18trimfindreplacering">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test18_trim_find_replace.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test18_trim_find_replace.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Trim, find and replace by grapheme clusters</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># unicodeTrim() removes all the Unicode white space (Ring trim() removes ASCII spaces only)</span>
+	cIdeographicSpace = unicodeChar(0x3000)
+	cNoBreakSpace = unicodeChar(0xA0)
+	cText = cIdeographicSpace + <span class="s">" "</span> + char(<span class="n">9</span>) + <span class="s">"Hello World"</span> + cNoBreakSpace + nl
+	? <span class="s">"Ring trim()          : ["</span> + trim(cText) + <span class="s">"]"</span>
+	? <span class="s">"unicodeTrim()        : ["</span> + unicodeTrim(cText) + <span class="s">"]"</span>
+	? <span class="s">"unicodeTrimLeft()    : ["</span> + unicodeTrimLeft(<span class="s">"   left and right   "</span>) + <span class="s">"]"</span>
+	? <span class="s">"unicodeTrimRight()   : ["</span> + unicodeTrimRight(<span class="s">"   left and right   "</span>) + <span class="s">"]"</span>
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeFind() returns the position in user-perceived characters</span>
+	cText = <span class="s">"👨‍👩‍👧 family and 🇪🇬 flag"</span>
+	? <span class="s">"Text : "</span> + cText
+	? <span class="s">"unicodeFind('flag')      : "</span> + unicodeFind(cText, <span class="s">"flag"</span>)
+	? <span class="s">"unicodeFind('🇪🇬')        : "</span> + unicodeFind(cText, <span class="s">"🇪🇬"</span>)
+	? <span class="s">"unicodeFind('👩')        : "</span> + unicodeFind(cText, <span class="s">"👩"</span>) + <span class="s">"  (part of the family emoji, not a character)"</span>
+	? <span class="s">"Ring substr() byte index : "</span> + substr(cText, <span class="s">"flag"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># A match must be a whole character: "e" is not found inside "e" + combining accent</span>
+	cAccented = <span class="s">"Cafe"</span> + unicodeChar(0x301) + <span class="s">" menu"</span>
+	? <span class="s">"Text : "</span> + cAccented
+	? <span class="s">"unicodeFind('e')     : "</span> + unicodeFind(cAccented, <span class="s">"e"</span>)
+	? <span class="s">"unicodeReplace(e, E) : "</span> + unicodeReplace(cAccented, <span class="s">"e"</span>, <span class="s">"E"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeReplace() replaces all the matches, and is safe for strings that contain char(0)</span>
+	? unicodeReplace(<span class="s">"one, two, three"</span>, <span class="s">", "</span>, <span class="s">" → "</span>)
+	cData = <span class="s">"field1"</span> + char(<span class="n">0</span>) + <span class="s">"field2"</span> + char(<span class="n">0</span>) + <span class="s">"field3"</span>
+	? unicodeReplace(cData, char(<span class="n">0</span>), <span class="s">" | "</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># The UnicodeString class</span>
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"   Ring is a practical language   "</span>)
+	? <span class="s">"["</span> + oText.<span class="f">trimSpaces</span>().<span class="f">replaceText</span>(<span class="s">"practical"</span>, <span class="s">"practical, general-purpose"</span>).<span class="f">value</span>() + <span class="s">"]"</span>
+	? <span class="s">"findText('language') : "</span> + oText.<span class="f">findText</span>(<span class="s">"language"</span>)</code></pre></div></details>
+<h3 id="p-samples-test19fuzztestring">test19_fuzz_test.ring<a class="anchor" href="#p-samples-test19fuzztestring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test19_fuzz_test.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test19_fuzz_test.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Fuzz test: random text (including invalid UTF-8) checked with rules that must always hold</span>
+<span class="c"># Reports the problems found; Problems: 0 is the expected result</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="c"># Global, so the code in eval() can read it</span>
+cFuzzInput = <span class="s">""</span>
+
+<span class="c"># Codepoints used to build the random text (letters, marks, CJK, emoji parts, spaces, controls, Arabic)</span>
+aPoolCodes = [0x20, 0x20, 0x20, 0x41, 0x61, 0x7A, 0x27, 0x2C, 0x2E, 0x0A, 0x0D, 0x09, 0x00,
+	0xE9, 0x301, 0x308, 0x327, 0xDF, 0x130, 0x131, 0x3A3, 0x3C3, 0x416, 0x1C5,
+	0x4E00, 0x65E5, 0x672C, 0x3002, 0x3001, 0x300C, 0x300D, 0x3000, 0xFF21, 0xFF41,
+	0x628, 0x64E, 0x651, 0x660, 0x915, 0x94D, 0x937, 0xAC00, 0x1100, 0x1161, 0x11A8,
+	0x1F600, 0x1F468, 0x200D, 0x1F469, 0x1F467, 0x1F1EA, 0x1F1EC, 0x1F1EF, 0x1F1F5,
+	0x1F44D, 0x1F3FD, 0xFE0F, 0x2764, 0xAD, 0x200B, 0xFB01, 0x2460, 0x2019, 0x2014, 0xFFFD, 0x10FFFF, 0xE000,
+	0x627, 0x623, 0x625, 0x622, 0x671, 0x629, 0x649, 0x624, 0x626, 0x640, 0x644, 0x645, 0x64B, 0x650, 0x652,
+	0x653, 0x654, 0x670, 0x6D6, 0x60C, 0x61B, 0x61F, 0x663, 0x6F4, 0xFEFB, 0xFDF2, 0xFEE3, 0x200C, 0x200F, 0x966]
+
+<span class="k">func</span> <span class="f">main</span>
+	nRuns = <span class="n">3000</span>
+	unicodeSetupConsole()
+	nProblems = <span class="n">0</span>
+	nInvalid = <span class="n">0</span>
+	<span class="k">for</span> nRun = <span class="n">1</span> <span class="k">to</span> nRuns
+		cStr = randomText()
+		lCorrupt = random(<span class="n">4</span>) = <span class="n">0</span>
+		<span class="k">if</span> lCorrupt
+			cStr = corrupt(cStr)
+		<span class="k">ok</span>
+		<span class="k">if</span> utf8proc_isvalid(cStr)
+			nProblems += checkValid(cStr)
+		<span class="k">else</span>
+			nInvalid++
+			nProblems += checkInvalid(cStr)
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	? <span class="s">"Runs: "</span> + nRuns + <span class="s">"  Invalid inputs: "</span> + nInvalid + <span class="s">"  Problems: "</span> + nProblems
+
+<span class="k">func</span> <span class="f">randomText</span>
+	nCount = random(<span class="n">40</span>)
+	aCodes = []
+	nPool = len(aPoolCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		aCodes + aPoolCodes[random(nPool - <span class="n">1</span>) + <span class="n">1</span>]
+	<span class="k">next</span>
+	<span class="k">return</span> utf8proc_fromcodepoints(aCodes)
+
+<span class="k">func</span> <span class="f">corrupt</span> cStr
+	nSize = len(cStr)
+	nTimes = random(<span class="n">3</span>) + <span class="n">1</span>
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nTimes
+		cByte = char(random(<span class="n">255</span>))
+		<span class="k">if</span> nSize = <span class="n">0</span>
+			cStr = cByte
+		<span class="k">else</span>
+			nPos = random(nSize - <span class="n">1</span>) + <span class="n">1</span>
+			cStr = left(cStr, nPos - <span class="n">1</span>) + cByte + substr(cStr, nPos + <span class="n">1</span>)
+		<span class="k">ok</span>
+		nSize = len(cStr)
+	<span class="k">next</span>
+	<span class="k">return</span> cStr
+
+<span class="k">func</span> <span class="f">problem</span> cWhat, cStr
+	? <span class="s">"PROBLEM: "</span> + cWhat + <span class="s">" : "</span> + unicodeToHex(utf8proc_replaceinvalid(cStr))
+	<span class="k">return</span> <span class="n">1</span>
+
+<span class="k">func</span> <span class="f">checkValid</span> cStr
+	nProblems = <span class="n">0</span>
+	aGraphemes = utf8proc_graphemes(cStr)
+	<span class="k">if</span> joinList(aGraphemes, <span class="s">""</span>) != cStr  nProblems += problem(<span class="s">"graphemes join"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> len(aGraphemes) != utf8proc_graphemecount(cStr)  nProblems += problem(<span class="s">"graphemecount"</span>, cStr) <span class="k">ok</span>
+	aCodes = utf8proc_codepoints(cStr)
+	<span class="k">if</span> utf8proc_fromcodepoints(aCodes) != cStr  nProblems += problem(<span class="s">"codepoints round trip"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> len(aCodes) != utf8proc_length(cStr)  nProblems += problem(<span class="s">"length"</span>, cStr) <span class="k">ok</span>
+	nWidth = <span class="n">0</span>
+	nCount = len(aGraphemes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		nWidth += utf8proc_displaywidth(aGraphemes[x])
+	<span class="k">next</span>
+	<span class="k">if</span> nWidth != utf8proc_displaywidth(cStr)  nProblems += problem(<span class="s">"displaywidth sum"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> utf8proc_NFC(utf8proc_NFD(cStr)) != utf8proc_NFC(cStr)  nProblems += problem(<span class="s">"NFC(NFD)"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> utf8proc_replaceinvalid(cStr) != cStr  nProblems += problem(<span class="s">"replaceinvalid changed valid text"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> utf8proc_length(utf8proc_upperstring(cStr)) != len(aCodes)  nProblems += problem(<span class="s">"upper length"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> utf8proc_length(utf8proc_titlestring(cStr)) != len(aCodes)  nProblems += problem(<span class="s">"title length"</span>, cStr) <span class="k">ok</span>
+	cTrimmed = utf8proc_trim(cStr)
+	<span class="k">if</span> utf8proc_trim(cTrimmed) != cTrimmed <span class="k">or</span> (cTrimmed != <span class="s">""</span> <span class="k">and</span> utf8proc_find(cStr, cTrimmed) = <span class="n">0</span>)
+		nProblems += problem(<span class="s">"trim"</span>, cStr)
+	<span class="k">ok</span>
+	<span class="k">if</span> utf8proc_replace(cStr, <span class="s">"a"</span>, <span class="s">"a"</span>) != cStr  nProblems += problem(<span class="s">"replace with the same text"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> nCount &gt; <span class="n">0</span>
+		cLast = aGraphemes[nCount]
+		<span class="k">if</span> utf8proc_find(cStr, cLast) = <span class="n">0</span>  nProblems += problem(<span class="s">"find last grapheme"</span>, cStr) <span class="k">ok</span>
+		<span class="k">if</span> utf8proc_replace(cStr, cLast, <span class="s">""</span>) = cStr  nProblems += problem(<span class="s">"replace last grapheme"</span>, cStr) <span class="k">ok</span>
+	<span class="k">ok</span>
+	cNormalized = unicodeArabicNormalize(cStr)
+	<span class="k">if</span> unicodeArabicNormalize(cNormalized) != cNormalized  nProblems += problem(<span class="s">"Arabic normalize twice"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> unicodeArabicHasTashkeel(unicodeArabicStripTashkeel(cStr))  nProblems += problem(<span class="s">"Tashkeel after strip"</span>, cStr) <span class="k">ok</span>
+	cAscii = utf8proc_asciidigits(cStr)
+	<span class="k">if</span> hasOtherDigits(cAscii)  nProblems += problem(<span class="s">"non ASCII digits after asciidigits"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> utf8proc_asciidigits(unicodeArabicDigits(cStr)) != cAscii  nProblems += problem(<span class="s">"Arabic digits round trip"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> utf8proc_mapchars(cStr, []) != cStr  nProblems += problem(<span class="s">"mapchars without pairs"</span>, cStr) <span class="k">ok</span>
+	<span class="k">if</span> unicodeArabicCharCount(cStr) &gt; len(aCodes)  nProblems += problem(<span class="s">"Arabic char count"</span>, cStr) <span class="k">ok</span>
+	cShaped = utf8proc_arabicshape(cStr)
+	<span class="k">if</span> utf8proc_length(cShaped) &gt; len(aCodes)  nProblems += problem(<span class="s">"shaping added codepoints"</span>, cStr) <span class="k">ok</span>
+	<span class="c"># The characters between Lam and Alef (transparent for joining) move after the Lam-Alef ligature</span>
+	<span class="k">if</span> withoutTransparent(utf8proc_NFKD(cShaped)) != withoutTransparent(utf8proc_NFKD(cStr))
+		nProblems += problem(<span class="s">"shaping changed the text"</span>, cStr)
+	<span class="k">ok</span>
+	cVisual = utf8proc_bidivisual(cStr, UNICODE_DIRECTION_AUTO)
+	<span class="c"># (the width can change: a mark without a letter joins another character after reordering)</span>
+	<span class="k">if</span> len(cVisual) != len(cStr) <span class="k">or</span> utf8proc_length(cVisual) != len(aCodes)
+		nProblems += problem(<span class="s">"visual order changed the size"</span>, cStr)
+	<span class="k">ok</span>
+	cConsole = utf8proc_avoidligatures(cVisual)
+	<span class="k">if</span> len(cConsole) != len(cVisual) <span class="k">or</span> utf8proc_NFKC(cConsole) != utf8proc_NFKC(cVisual)
+		nProblems += problem(<span class="s">"avoid ligatures changed the text"</span>, cStr)
+	<span class="k">ok</span>
+	<span class="k">if</span> utf8proc_countranges(cStr, [[0x0590, 0x08FF], [0xFB1D, 0xFDFF], [0xFE70, 0xFEFF], [0x200F, 0x200F], [0x202B, 0x202B], [0x202E, 0x202E], [0x2067, 0x2067]]) = <span class="n">0</span> <span class="k">and</span>
+	   utf8proc_bidivisual(cStr, UNICODE_DIRECTION_LTR) != cStr
+		nProblems += problem(<span class="s">"visual order changed LTR text"</span>, cStr)
+	<span class="k">ok</span>
+	aWords = utf8proc_words(cStr)
+	nCount = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> aWords[x] = <span class="s">""</span> <span class="k">or</span> substr(cStr, aWords[x]) = <span class="n">0</span>  nProblems += problem(<span class="s">"word not in text"</span>, cStr) <span class="k">exit</span> <span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">for</span> nMax = <span class="n">1</span> <span class="k">to</span> <span class="n">12</span>
+		cCut = utf8proc_truncatewidth(cStr, nMax)
+		<span class="k">if</span> left(cStr, len(cCut)) != cCut <span class="k">or</span> utf8proc_displaywidth(cCut) &gt; nMax
+			nProblems += problem(<span class="s">"truncatewidth "</span> + nMax, cStr)
+		<span class="k">ok</span>
+		aLines = utf8proc_wrap(cStr, nMax)
+		nLines = len(aLines)
+		<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nLines
+			<span class="k">if</span> utf8proc_displaywidth(aLines[x]) &gt; nMax <span class="k">and</span> utf8proc_graphemecount(aLines[x]) &gt; <span class="n">1</span>
+				nProblems += problem(<span class="s">"wrap width "</span> + nMax, cStr)
+				<span class="k">exit</span>
+			<span class="k">ok</span>
+		<span class="k">next</span>
+		<span class="k">if</span> withoutBreaks(joinList(aLines, <span class="s">""</span>)) != withoutBreaks(cStr)
+			nProblems += problem(<span class="s">"wrap lost text "</span> + nMax, cStr)
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">return</span> nProblems
+
+<span class="k">func</span> <span class="f">checkInvalid</span> cStr
+	nProblems = <span class="n">0</span>
+	cFuzzInput = cStr
+	cFixed = utf8proc_replaceinvalid(cStr)
+	<span class="k">if</span> ! utf8proc_isvalid(cFixed)  nProblems += problem(<span class="s">"replaceinvalid result invalid"</span>, cStr) <span class="k">ok</span>
+	<span class="c"># eval() is used because a "call" instruction that runs different functions can call the wrong one</span>
+	aFunctions = [<span class="s">"utf8proc_NFC"</span>, <span class="s">"utf8proc_NFKC_Casefold"</span>, <span class="s">"utf8proc_graphemes"</span>, <span class="s">"utf8proc_codepoints"</span>,
+		<span class="s">"utf8proc_length"</span>, <span class="s">"utf8proc_displaywidth"</span>, <span class="s">"utf8proc_upperstring"</span>, <span class="s">"utf8proc_words"</span>, <span class="s">"utf8proc_graphemecount"</span>,
+		<span class="s">"utf8proc_trim"</span>, <span class="s">"utf8proc_titlestring"</span>, <span class="s">"utf8proc_asciidigits"</span>, <span class="s">"unicodeArabicNormalize"</span>, <span class="s">"unicodeArabicSearchKey"</span>,
+		<span class="s">"utf8proc_arabicshape"</span>, <span class="s">"unicodeBidiVisual"</span>, <span class="s">"unicodeArabicVisual"</span>, <span class="s">"unicodeArabicConsole"</span>]
+	nCount = len(aFunctions)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		lRaised = <span class="k">False</span>
+		<span class="k">try</span>
+			eval(<span class="s">""</span> + aFunctions[x] + <span class="s">"(cFuzzInput)"</span>)
+		<span class="k">catch</span>
+			lRaised = <span class="k">True</span>
+		<span class="k">done</span>
+		<span class="k">if</span> ! lRaised  nProblems += problem(aFunctions[x] + <span class="s">" accepted invalid input"</span>, cStr) <span class="k">ok</span>
+	<span class="k">next</span>
+	lRaised = <span class="k">False</span>
+	<span class="k">try</span> utf8proc_wrap(cStr, <span class="n">5</span>) <span class="k">catch</span> lRaised = <span class="k">True</span> <span class="k">done</span>
+	<span class="k">if</span> ! lRaised  nProblems += problem(<span class="s">"wrap accepted invalid input"</span>, cStr) <span class="k">ok</span>
+	lRaised = <span class="k">False</span>
+	<span class="k">try</span> utf8proc_find(cStr, <span class="s">"a"</span>) <span class="k">catch</span> lRaised = <span class="k">True</span> <span class="k">done</span>
+	<span class="k">if</span> ! lRaised  nProblems += problem(<span class="s">"find accepted invalid input"</span>, cStr) <span class="k">ok</span>
+	<span class="k">return</span> nProblems
+
+<span class="k">func</span> <span class="f">withoutTransparent</span> cStr
+	<span class="c"># Remove the marks and the format characters (and the space that NFKC adds before some isolated marks)</span>
+	aCodes = utf8proc_codepoints(cStr)
+	aKept = []
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		nCategory = utf8proc_category(aCodes[x])
+		<span class="k">if</span> ! ( nCategory = UTF8PROC_CATEGORY_MN <span class="k">or</span> nCategory = UTF8PROC_CATEGORY_ME <span class="k">or</span> nCategory = UTF8PROC_CATEGORY_CF )
+			aKept + aCodes[x]
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">return</span> utf8proc_fromcodepoints(aKept)
+
+<span class="k">func</span> <span class="f">hasOtherDigits</span> cStr
+	aCodes = utf8proc_codepoints(cStr)
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> aCodes[x] &gt; 0x7F <span class="k">and</span> utf8proc_digitvalue(aCodes[x]) &gt;= <span class="n">0</span>
+			<span class="k">return</span> <span class="k">True</span>
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">return</span> <span class="k">False</span>
+
+<span class="k">func</span> <span class="f">withoutBreaks</span> cStr
+	<span class="c"># wrap() removes the spaces where lines break and the line break characters</span>
+	<span class="c"># (filtered by codepoints: Ring substr() replace is not safe for strings that contain char(0))</span>
+	aCodes = utf8proc_codepoints(cStr)
+	aKept = []
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> ! ( aCodes[x] = 0x0A <span class="k">or</span> aCodes[x] = 0x0D <span class="k">or</span> utf8proc_category(aCodes[x]) = UTF8PROC_CATEGORY_ZS )
+			aKept + aCodes[x]
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">return</span> utf8proc_fromcodepoints(aKept)
+
+<span class="k">func</span> <span class="f">joinList</span> aList, cSep
+	cResult = <span class="s">""</span>
+	nCount = len(aList)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> x &gt; <span class="n">1</span> cResult += cSep <span class="k">ok</span>
+		cResult += aList[x]
+	<span class="k">next</span>
+	<span class="k">return</span> cResult</code></pre></div></details>
+<h3 id="p-samples-test20arabictashkeelring">test20_arabic_tashkeel.ring<a class="anchor" href="#p-samples-test20arabictashkeelring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test20_arabic_tashkeel.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test20_arabic_tashkeel.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic Tashkeel (diacritics): count, find and remove them</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aTexts = [
+		<span class="s">"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"</span>,
+		<span class="s">"الْعِلْمُ نُورٌ"</span>,
+		<span class="s">"كَتَبَ الطَّالِبُ الدَّرْسَ"</span>,
+		<span class="s">"العلم نور"</span>
+	]
+
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText = aTexts[x]
+		? <span class="s">"Text           : "</span> + cText
+		? <span class="s">"Has Tashkeel   : "</span> + unicodeArabicHasTashkeel(cText)
+		? <span class="s">"Bytes          : "</span> + len(cText)
+		? <span class="s">"Codepoints     : "</span> + unicodeLength(cText)
+		? <span class="s">"Characters     : "</span> + unicodeGraphemeCount(cText) + <span class="s">"  (a letter and its marks are one character)"</span>
+		? <span class="s">"Display width  : "</span> + unicodeWidth(cText) + <span class="s">"  (the marks use no columns)"</span>
+		? <span class="s">"Without marks  : "</span> + unicodeArabicStripTashkeel(cText)
+		? <span class="s">""</span>
+	<span class="k">next</span>
+
+	<span class="c"># Each character (grapheme cluster) with its codepoints</span>
+	cWord = <span class="s">"الرَّحْمَٰنِ"</span>
+	? <span class="s">"The characters of: "</span> + cWord
+	aGraphemes = unicodeGraphemes(cWord)
+	nCount = len(aGraphemes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"   "</span> + x + <span class="s">" : "</span> + unicodePadRight(aGraphemes[x], <span class="n">3</span>) + unicodeToHex(aGraphemes[x])
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeArabicStripTashkeel() removes the Arabic marks only,</span>
+	<span class="c"># unicodeStripMarks() removes all the marks (also the Hamza of أ and the accents of other scripts)</span>
+	cMixed = <span class="s">"أَكَلَ الأَسَدُ - Café"</span>
+	? <span class="s">"Text                         : "</span> + cMixed
+	? <span class="s">"unicodeArabicStripTashkeel() : "</span> + unicodeArabicStripTashkeel(cMixed)
+	? <span class="s">"unicodeStripMarks()          : "</span> + unicodeStripMarks(cMixed)
+	? <span class="s">""</span>
+
+	<span class="c"># The Tashkeel table (built from the Unicode data: the nonspacing marks of the Arabic blocks)</span>
+	aPairs = unicodeArabicTashkeelPairs()
+	? <span class="s">"Number of Tashkeel marks : "</span> + len(aPairs)
+	cLine = <span class="s">"First marks : "</span>
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> <span class="n">12</span>
+		cLine += unicodeToHex(unicodeChar(aPairs[x][<span class="n">1</span>])) + <span class="s">" "</span>
+	<span class="k">next</span>
+	? cLine</code></pre></div></details>
+<h3 id="p-samples-test21arabicnormalizationring">test21_arabic_normalization.ring<a class="anchor" href="#p-samples-test21arabicnormalizationring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test21_arabic_normalization.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test21_arabic_normalization.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic normalization: Alef forms, Tatweel, presentation forms and ligatures</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># The Alef forms (with Hamza above, Hamza below, Madda and Wasla) become Alef</span>
+	? <span class="s">"Alef forms"</span>
+	aWords = [<span class="s">"أسد"</span>, <span class="s">"إناء"</span>, <span class="s">"آلة"</span>, <span class="s">"ٱلكتاب"</span>]
+	nCount = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"   "</span> + unicodePadRight(aWords[x], <span class="n">8</span>) + <span class="s">" =&gt; "</span> + unicodeArabicNormalizeAlef(aWords[x]) +
+		  <span class="s">"   "</span> + unicodeToHex(left(aWords[x], <span class="n">2</span>))
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Tatweel (Kashida) stretches the words</span>
+	cStretched = <span class="s">"جمـــيل جـدا"</span>
+	? <span class="s">"Tatweel    : "</span> + cStretched + <span class="s">" =&gt; "</span> + unicodeArabicRemoveTatweel(cStretched)
+	? <span class="s">""</span>
+
+	<span class="c"># Presentation forms (the shaped letters stored in old documents) and ligatures</span>
+	cShaped = unicodeFromCodepoints([0xFEE3, 0xFEAE, 0xFEA3, 0xFE92, 0xFE8E])
+	? <span class="s">"Presentation forms : "</span> + unicodeToHex(cShaped)
+	? <span class="s">"After normalize    : "</span> + unicodeArabicNormalize(cShaped) + <span class="s">"  "</span> + unicodeToHex(unicodeArabicNormalize(cShaped))
+	? <span class="s">"Lam-Alef ligature  : "</span> + unicodeToHex(unicodeChar(0xFEFB)) + <span class="s">" =&gt; "</span> + unicodeArabicNormalize(unicodeChar(0xFEFB))
+	? <span class="s">"Allah ligature     : "</span> + unicodeToHex(unicodeChar(0xFDF2)) + <span class="s">" =&gt; "</span> + unicodeArabicNormalize(unicodeChar(0xFDF2))
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeArabicNormalize() does all the steps: NFKC, Tashkeel, Tatweel and Alef forms</span>
+	aTexts = [
+		<span class="s">"إِنَّ الْعِلْمَ نُــــورٌ"</span>,
+		<span class="s">"ﻣﺮﺣﺒﺎ بالأصدقاء"</span>,
+		<span class="s">"ٱلْحَمْدُ لِلَّهِ"</span>
+	]
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"Text       : "</span> + aTexts[x]
+		? <span class="s">"Normalized : "</span> + unicodeArabicNormalize(aTexts[x])
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeArabicSearchKey() also unifies the letters that are often written in different ways</span>
+	aPairs = [
+		[<span class="s">"مدرسة"</span>, <span class="s">"مدرسه"</span>],
+		[<span class="s">"مستشفى"</span>, <span class="s">"مستشفي"</span>],
+		[<span class="s">"سؤال"</span>, <span class="s">"سوال"</span>],
+		[<span class="s">"شاطئ"</span>, <span class="s">"شاطي"</span>],
+		[<span class="s">"أَسَد"</span>, <span class="s">"اسد"</span>]
+	]
+	? <span class="s">"Search keys"</span>
+	nCount = len(aPairs)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cWord1 = aPairs[x][<span class="n">1</span>]
+		cWord2 = aPairs[x][<span class="n">2</span>]
+		? <span class="s">"   "</span> + unicodePadRight(cWord1, <span class="n">8</span>) + unicodePadRight(cWord2, <span class="n">8</span>) +
+		  <span class="s">"equal: "</span> + (unicodeArabicSearchKey(cWord1) = unicodeArabicSearchKey(cWord2)) +
+		  <span class="s">"  key: "</span> + unicodeArabicSearchKey(cWord1)
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test22arabicsearchring">test22_arabic_search.ring<a class="anchor" href="#p-samples-test22arabicsearchring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test22_arabic_search.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test22_arabic_search.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic search that ignores Tashkeel, Tatweel, Hamza forms, Teh Marbuta, Alef Maksura and digit forms</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aBooks = [
+		<span class="s">"مُقَدِّمَةٌ فِي عِلْمِ الحاسوب"</span>,
+		<span class="s">"تعلم البرمجة بلغة رينج"</span>,
+		<span class="s">"الرياضيات للمدرسة الإعدادية"</span>,
+		<span class="s">"دليل المكتبــة العامة"</span>,
+		<span class="s">"أساسيات الذكاء الاصطناعي"</span>,
+		<span class="s">"قصص قصيرة للأطفال - الجزء ٢"</span>,
+		<span class="s">"كتاب الطبخ: مائة وصفة"</span>,
+		<span class="s">"اللغة العربية للمستوى الأول"</span>
+	]
+
+	<span class="c"># Build the search keys once</span>
+	aKeys = []
+	nCount = len(aBooks)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		aKeys + unicodeArabicSearchKey(aBooks[x])
+	<span class="k">next</span>
+
+	aQueries = [<span class="s">"مقدمة"</span>, <span class="s">"مدرسه"</span>, <span class="s">"مكتبة"</span>, <span class="s">"اساسيات"</span>, <span class="s">"الجزء 2"</span>, <span class="s">"رينج"</span>, <span class="s">"الاول"</span>, <span class="s">"علوم"</span>]
+	nQueries = len(aQueries)
+	<span class="k">for</span> nQuery = <span class="n">1</span> <span class="k">to</span> nQueries
+		cKey = unicodeArabicSearchKey(aQueries[nQuery])
+		? <span class="s">"Search: "</span> + aQueries[nQuery]
+		lFound = <span class="k">False</span>
+		<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+			<span class="k">if</span> substr(aKeys[x], cKey) &gt; <span class="n">0</span>
+				? <span class="s">"   "</span> + aBooks[x]
+				lFound = <span class="k">True</span>
+			<span class="k">ok</span>
+		<span class="k">next</span>
+		<span class="k">if</span> ! lFound
+			? <span class="s">"   (no results)"</span>
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Search in one text using unicodeArabicSearch()</span>
+	cText = <span class="s">"ذَهَبْتُ إِلَى المَدْرَسَةِ فِي الصَّبَاحِ"</span>
+	? <span class="s">"Text : "</span> + cText
+	? <span class="s">"Contains 'المدرسه'  : "</span> + unicodeArabicSearch(cText, <span class="s">"المدرسه"</span>)
+	? <span class="s">"Contains 'الى'      : "</span> + unicodeArabicSearch(cText, <span class="s">"الى"</span>)
+	? <span class="s">"Contains 'المساء'   : "</span> + unicodeArabicSearch(cText, <span class="s">"المساء"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeFind() and unicodeReplace() work on exact text (whole characters)</span>
+	cText = <span class="s">"العلم نور والجهل ظلام"</span>
+	? <span class="s">"Text                     : "</span> + cText
+	? <span class="s">"unicodeFind('نور')       : "</span> + unicodeFind(cText, <span class="s">"نور"</span>)
+	? <span class="s">"unicodeReplace(نور, ضياء) : "</span> + unicodeReplace(cText, <span class="s">"نور"</span>, <span class="s">"ضياء"</span>)</code></pre></div></details>
+<h3 id="p-samples-test23arabicsortring">test23_arabic_sort.ring<a class="anchor" href="#p-samples-test23arabicsortring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test23_arabic_sort.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test23_arabic_sort.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Sorting Arabic words</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aWords = [<span class="s">"يوم"</span>, <span class="s">"إبرة"</span>, <span class="s">"باب"</span>, <span class="s">"أرض"</span>, <span class="s">"ابن"</span>, <span class="s">"آلة"</span>, <span class="s">"تفاح"</span>, <span class="s">"مَدْرَسَة"</span>, <span class="s">"ماء"</span>, <span class="s">"ﻻعب"</span>,
+		  <span class="s">"ثلج"</span>, <span class="s">"جبل"</span>, <span class="s">"سـمـاء"</span>, <span class="s">"حديقة"</span>, <span class="s">"خبز"</span>, <span class="s">"دار"</span>, <span class="s">"ذهب"</span>, <span class="s">"رمل"</span>, <span class="s">"زيت"</span>, <span class="s">"شمس"</span>]
+
+	<span class="c"># Ring sort() compares bytes: the Hamza forms, the Tashkeel and the presentation forms go to wrong places</span>
+	showList(<span class="s">"sort()"</span>, sort(aWords))
+
+	<span class="c"># unicodeArabicSort() compares the Arabic search keys (the order of the Arabic alphabet)</span>
+	showList(<span class="s">"unicodeArabicSort()"</span>, unicodeArabicSort(aWords))
+
+	<span class="c"># Mixed Arabic and English list</span>
+	aMixed = [<span class="s">"كتاب"</span>, <span class="s">"Book"</span>, <span class="s">"قلم"</span>, <span class="s">"apple"</span>, <span class="s">"Zebra"</span>, <span class="s">"باب"</span>, <span class="s">"Égypte"</span>]
+	showList(<span class="s">"unicodeArabicSort() mixed"</span>, unicodeArabicSort(aMixed))
+
+	<span class="c"># unicodeArabicCompare() returns -1, 0 or 1</span>
+	aPairs = [[<span class="s">"باب"</span>, <span class="s">"بيت"</span>], [<span class="s">"مَدْرَسَة"</span>, <span class="s">"مدرسه"</span>], [<span class="s">"ياء"</span>, <span class="s">"ألف"</span>]]
+	nCount = len(aPairs)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"unicodeArabicCompare("</span> + aPairs[x][<span class="n">1</span>] + <span class="s">", "</span> + aPairs[x][<span class="n">2</span>] + <span class="s">") = "</span> +
+		  unicodeArabicCompare(aPairs[x][<span class="n">1</span>], aPairs[x][<span class="n">2</span>])
+	<span class="k">next</span>
+
+<span class="k">func</span> <span class="f">showList</span> cTitle, aList
+	? cTitle
+	cLine = <span class="s">"   "</span>
+	nCount = len(aList)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> x &gt; <span class="n">1</span>
+			cLine += <span class="s">" ، "</span>
+		<span class="k">ok</span>
+		cLine += aList[x]
+	<span class="k">next</span>
+	? cLine
+	? <span class="s">""</span></code></pre></div></details>
+<h3 id="p-samples-test24arabicdigitsring">test24_arabic_digits.ring<a class="anchor" href="#p-samples-test24arabicdigitsring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test24_arabic_digits.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test24_arabic_digits.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic-Indic and Persian digits</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># Convert between the digit forms</span>
+	cText = <span class="s">"الصفحة 15 من 230 - سنة 2026"</span>
+	? <span class="s">"ASCII digits         : "</span> + cText
+	? <span class="s">"Arabic-Indic digits  : "</span> + unicodeArabicDigits(cText)
+	? <span class="s">"Persian/Urdu digits  : "</span> + unicodePersianDigits(cText)
+	? <span class="s">"Back to ASCII digits : "</span> + unicodeAsciiDigits(unicodeArabicDigits(cText))
+	? <span class="s">""</span>
+
+	<span class="c"># unicodeAsciiDigits() converts the decimal digits of all the scripts</span>
+	aNumbers = [<span class="s">"٠١٢٣٤٥٦٧٨٩"</span>, <span class="s">"۰۱۲۳۴۵۶۷۸۹"</span>, <span class="s">"०१२३४५६७८९"</span>, <span class="s">"০১২৩৪৫৬৭৮৯"</span>, <span class="s">"０１２３４５６７８９"</span>]
+	nCount = len(aNumbers)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? unicodePadRight(aNumbers[x], <span class="n">12</span>) + <span class="s">" =&gt; "</span> + unicodeAsciiDigits(aNumbers[x])
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Calculations with numbers written in Arabic-Indic digits</span>
+	cPrice = <span class="s">"١٢٥"</span>
+	cCount = <span class="s">"٤"</span>
+	nTotal = number(unicodeAsciiDigits(cPrice)) * number(unicodeAsciiDigits(cCount))
+	? <span class="s">"Price "</span> + cPrice + <span class="s">" x "</span> + cCount + <span class="s">" = "</span> + unicodeArabicDigits(<span class="s">""</span> + nTotal)
+	? <span class="s">""</span>
+
+	<span class="c"># Sum of the numbers in an Arabic sentence</span>
+	cSentence = <span class="s">"اشتريت ٣ كتب و١٢ قلما و٥ دفاتر"</span>
+	aWords = unicodeWords(unicodeAsciiDigits(cSentence))
+	nSum = <span class="n">0</span>
+	nWords = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nWords
+		<span class="k">if</span> isdigit(aWords[x])
+			nSum += number(aWords[x])
+		<span class="k">else</span>
+			<span class="c"># Words like "و12" start with a letter</span>
+			cDigits = <span class="s">""</span>
+			nChars = len(aWords[x])
+			<span class="k">for</span> y = <span class="n">1</span> <span class="k">to</span> nChars
+				<span class="k">if</span> isdigit(aWords[x][y])
+					cDigits += aWords[x][y]
+				<span class="k">ok</span>
+			<span class="k">next</span>
+			<span class="k">if</span> cDigits != <span class="s">""</span>
+				nSum += number(cDigits)
+			<span class="k">ok</span>
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	? <span class="s">"Sentence : "</span> + cSentence
+	? <span class="s">"Sum      : "</span> + unicodeArabicDigits(<span class="s">""</span> + nSum)
+	? <span class="s">""</span>
+
+	<span class="c"># The value of one digit</span>
+	aDigits = [<span class="s">"٧"</span>, <span class="s">"۸"</span>, <span class="s">"३"</span>, <span class="s">"9"</span>, <span class="s">"ب"</span>]
+	nCount = len(aDigits)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"unicodeDigitValue("</span> + aDigits[x] + <span class="s">") = "</span> + unicodeDigitValue(aDigits[x]) +
+		  <span class="s">"   "</span> + unicodeToHex(aDigits[x]) + <span class="s">"  "</span> + unicodeCategory(aDigits[x])
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test25arabicwordswrapring">test25_arabic_words_wrap.ring<a class="anchor" href="#p-samples-test25arabicwordswrapring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test25_arabic_words_wrap.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test25_arabic_words_wrap.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic words, word frequency and line wrapping</span>
+<span class="c"># Note: the lines are printed in logical order; terminals that support bidirectional text show them right to left</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># Words: the Arabic punctuation (، ؛ ؟) separates the words, the Tashkeel stays in the words</span>
+	cText = <span class="s">"قالَ المعلمُ: العلمُ نورٌ، والجهلُ ظلامٌ؛ فهل تحبُّ القراءةَ؟ نعم!"</span>
+	aWords = unicodeWords(cText)
+	? <span class="s">"Text  : "</span> + cText
+	? <span class="s">"Words : "</span> + unicodeWordCount(cText)
+	nCount = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"   "</span> + x + <span class="s">" : "</span> + aWords[x]
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Word frequency (the words are compared without Tashkeel)</span>
+	cParagraph = <span class="s">"الكتابُ صديقٌ، الكتاب معلمٌ، اقرأ الكتاب كل يوم، القراءة غذاء العقل، والعقل يحب القِراءة."</span>
+	aWords = unicodeWords(cParagraph)
+	aCounts = []
+	nCount = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cKey = unicodeArabicSearchKey(aWords[x])
+		nPos = <span class="n">0</span>
+		nItems = len(aCounts)
+		<span class="k">for</span> y = <span class="n">1</span> <span class="k">to</span> nItems
+			<span class="k">if</span> aCounts[y][<span class="n">1</span>] = cKey
+				nPos = y
+				<span class="k">exit</span>
+			<span class="k">ok</span>
+		<span class="k">next</span>
+		<span class="k">if</span> nPos = <span class="n">0</span>
+			aCounts + [cKey, <span class="n">1</span>]
+		<span class="k">else</span>
+			aCounts[nPos][<span class="n">2</span>]++
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	aCounts = sort(aCounts, <span class="n">2</span>)
+	? <span class="s">"Most used words:"</span>
+	<span class="k">for</span> x = len(aCounts) <span class="k">to</span> len(aCounts) - <span class="n">2</span> <span class="k">step</span> -<span class="n">1</span>
+		? <span class="s">"   "</span> + aCounts[x][<span class="n">1</span>] + <span class="s">" : "</span> + aCounts[x][<span class="n">2</span>]
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Wrap an Arabic paragraph by display width (the Tashkeel uses no columns)</span>
+	cParagraph = <span class="s">"إِنَّ اللُّغَةَ العَرَبِيَّةَ مِنْ أَقْدَمِ اللُّغَاتِ، وَهِيَ لُغَةٌ غَنِيَّةٌ بِالْمُفْرَدَاتِ وَالتَّرَاكِيبِ."</span>
+	nWidth = <span class="n">20</span>
+	aLines = unicodeWrap(cParagraph, nWidth)
+	? <span class="s">"Wrapped to "</span> + nWidth + <span class="s">" columns:"</span>
+	nCount = len(aLines)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"   ["</span> + aLines[x] + <span class="s">"] width: "</span> + unicodeWidth(aLines[x])
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Truncate an Arabic title for a narrow column</span>
+	cTitle = <span class="s">"مُقَدِّمَةٌ فِي عِلْمِ الحاسوب"</span>
+	<span class="k">for</span> nWidth = <span class="n">6</span> <span class="k">to</span> <span class="n">14</span> <span class="k">step</span> <span class="n">4</span>
+		? <span class="s">"Truncate to "</span> + nWidth + <span class="s">" : "</span> + unicodeTruncate(cTitle, nWidth)
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test26arabicpropertiesring">test26_arabic_properties.ring<a class="anchor" href="#p-samples-test26arabicpropertiesring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test26_arabic_properties.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test26_arabic_properties.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Unicode properties of Arabic characters</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	aChars = [
+		[<span class="s">"ب"</span>, <span class="s">"Letter Beh"</span>],
+		[<span class="s">"ة"</span>, <span class="s">"Letter Teh Marbuta"</span>],
+		[<span class="s">"ء"</span>, <span class="s">"Letter Hamza"</span>],
+		[unicodeChar(0x64E), <span class="s">"Fatha (mark)"</span>],
+		[unicodeChar(0x651), <span class="s">"Shadda (mark)"</span>],
+		[unicodeChar(0x670), <span class="s">"Superscript Alef"</span>],
+		[<span class="s">"ـ"</span>, <span class="s">"Tatweel"</span>],
+		[<span class="s">"٣"</span>, <span class="s">"Arabic-Indic digit"</span>],
+		[<span class="s">"۳"</span>, <span class="s">"Persian digit"</span>],
+		[<span class="s">"،"</span>, <span class="s">"Arabic comma"</span>],
+		[<span class="s">"؟"</span>, <span class="s">"Arabic question mark"</span>],
+		[<span class="s">"ﻻ"</span>, <span class="s">"Lam-Alef ligature"</span>],
+		[unicodeChar(0x200C), <span class="s">"Zero width non-joiner"</span>],
+		[unicodeChar(0x200F), <span class="s">"Right-to-left mark"</span>],
+		[<span class="s">"a"</span>, <span class="s">"Latin letter (for comparison)"</span>]
+	]
+
+	? unicodePadRight(<span class="s">"Code"</span>, <span class="n">10</span>) + unicodePadRight(<span class="s">"Cat"</span>, <span class="n">5</span>) + unicodePadRight(<span class="s">"Bidi"</span>, <span class="n">6</span>) +
+	  unicodePadRight(<span class="s">"RTL"</span>, <span class="n">5</span>) + unicodePadRight(<span class="s">"Width"</span>, <span class="n">7</span>) + unicodePadRight(<span class="s">"Arabic"</span>, <span class="n">8</span>) + <span class="s">"Name"</span>
+	? copy(<span class="s">"-"</span>, <span class="n">72</span>)
+	nCount = len(aChars)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cChar = aChars[x][<span class="n">1</span>]
+		? unicodePadRight(unicodeToHex(cChar), <span class="n">10</span>) + unicodePadRight(unicodeCategory(cChar), <span class="n">5</span>) +
+		  unicodePadRight(unicodeBidiClass(cChar), <span class="n">6</span>) + unicodePadRight(<span class="s">""</span> + unicodeIsRTL(cChar), <span class="n">5</span>) +
+		  unicodePadRight(<span class="s">""</span> + unicodeCharWidth(cChar), <span class="n">7</span>) + unicodePadRight(<span class="s">""</span> + unicodeIsArabic(cChar), <span class="n">8</span>) +
+		  aChars[x][<span class="n">2</span>]
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Classification of the characters of a word</span>
+	cWord = <span class="s">"مُدَرِّسَةٌ٢"</span>
+	? <span class="s">"Word: "</span> + cWord
+	aCodes = unicodeCodepoints(cWord)
+	nCount = len(aCodes)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		nCode = aCodes[x]
+		<span class="k">if</span> unicodeIsLetter(nCode) <span class="k">and</span> ! unicodeIsMark(nCode)
+			cKind = <span class="s">"letter"</span>
+		<span class="k">but</span> unicodeIsMark(nCode)
+			cKind = <span class="s">"mark"</span>
+		<span class="k">but</span> unicodeIsDigit(nCode)
+			cKind = <span class="s">"digit "</span> + unicodeDigitValue(nCode)
+		<span class="k">else</span>
+			cKind = <span class="s">"other"</span>
+		<span class="k">ok</span>
+		? <span class="s">"   "</span> + unicodeToHex(unicodeChar(nCode)) + <span class="s">" : "</span> + cKind
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Arabic characters in mixed text</span>
+	aTexts = [<span class="s">"Ring رينج 1.28"</span>, <span class="s">"Hello"</span>, <span class="s">"مرحبا"</span>]
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? unicodePadRight(aTexts[x], <span class="n">16</span>) + <span class="s">" has Arabic: "</span> + unicodeHasArabic(aTexts[x]) +
+		  <span class="s">"  Arabic codepoints: "</span> + unicodeArabicCharCount(aTexts[x])
+	<span class="k">next</span></code></pre></div></details>
+<h3 id="p-samples-test27arabicunittestsring">test27_arabic_unit_tests.ring<a class="anchor" href="#p-samples-test27arabicunittestsring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test27_arabic_unit_tests.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test27_arabic_unit_tests.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Unit tests for Arabic text</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+nArabicTestsPassed = <span class="n">0</span>
+nArabicTestsFailed = <span class="n">0</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	cFatha = unicodeChar(0x64E)
+	cShadda = unicodeChar(0x651)
+	cSukun = unicodeChar(0x652)
+	cBasmala = <span class="s">"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"</span>
+	cKnowledge = <span class="s">"الْعِلْمُ نُورٌ"</span>
+
+	? <span class="s">"Tashkeel"</span>
+	check(<span class="s">"Strip Tashkeel"</span>, unicodeArabicStripTashkeel(cKnowledge) = <span class="s">"العلم نور"</span>)
+	check(<span class="s">"Strip Tashkeel (Basmala, Superscript Alef)"</span>, unicodeArabicStripTashkeel(cBasmala) = <span class="s">"بسم الله الرحمن الرحيم"</span>)
+	check(<span class="s">"Strip Tashkeel keeps Hamza and Madda"</span>, unicodeArabicStripTashkeel(<span class="s">"أَسَدٌ آلَةٌ إِنَاءٌ"</span>) = <span class="s">"أسد آلة إناء"</span>)
+	check(<span class="s">"Strip Tashkeel keeps Latin accents"</span>, unicodeArabicStripTashkeel(<span class="s">"كَتَبَ Café"</span>) = <span class="s">"كتب Café"</span>)
+	check(<span class="s">"Strip Tashkeel of decomposed Hamza"</span>, unicodeArabicStripTashkeel(<span class="s">"ا"</span> + unicodeChar(0x654) + cFatha) = <span class="s">"أ"</span>)
+	check(<span class="s">"Has Tashkeel"</span>, unicodeArabicHasTashkeel(<span class="s">"كَتَبَ"</span>) <span class="k">and</span> ! unicodeArabicHasTashkeel(<span class="s">"كتب"</span>))
+	check(<span class="s">"Hamza is not Tashkeel"</span>, ! unicodeArabicHasTashkeel(<span class="s">"أسد"</span>))
+	check(<span class="s">"Tashkeel table"</span>, len(unicodeArabicTashkeelPairs()) &gt; <span class="n">100</span> <span class="k">and</span> unicodeArabicTashkeelPairs()[<span class="n">1</span>][<span class="n">2</span>] = -<span class="n">1</span>)
+	check(<span class="s">"unicodeStripMarks removes Hamza above"</span>, unicodeStripMarks(<span class="s">"أسد"</span>) = <span class="s">"اسد"</span>)
+
+	? <span class="s">"Normalization"</span>
+	check(<span class="s">"Remove Tatweel"</span>, unicodeArabicRemoveTatweel(<span class="s">"كتـــاب"</span>) = <span class="s">"كتاب"</span>)
+	check(<span class="s">"Normalize Alef forms"</span>, unicodeArabicNormalizeAlef(<span class="s">"أ إ آ ٱ"</span>) = <span class="s">"ا ا ا ا"</span>)
+	check(<span class="s">"Normalize presentation forms"</span>, unicodeArabicNormalize(unicodeFromCodepoints([0xFEE3, 0xFEAE, 0xFEA3, 0xFE92, 0xFE8E])) = <span class="s">"مرحبا"</span>)
+	check(<span class="s">"Normalize Lam-Alef ligature"</span>, unicodeArabicNormalize(unicodeChar(0xFEFB)) = <span class="s">"لا"</span>)
+	check(<span class="s">"Normalize Allah ligature"</span>, unicodeArabicNormalize(unicodeChar(0xFDF2)) = <span class="s">"الله"</span>)
+	check(<span class="s">"Normalize all steps"</span>, unicodeArabicNormalize(<span class="s">"إِنَّ الْعِلْمَ نُــــورٌ"</span>) = <span class="s">"ان العلم نور"</span>)
+	check(<span class="s">"Normalize composes after removing a mark"</span>, unicodeArabicNormalize(<span class="s">"A"</span> + unicodeChar(0x654) + unicodeChar(0x301)) = unicodeChar(0xC1))
+	check(<span class="s">"Strip Tashkeel composes after removing a mark"</span>, unicodeArabicStripTashkeel(unicodeChar(0x1100) + unicodeChar(0x653) + unicodeChar(0x1161)) = unicodeChar(0xAC00))
+	check(<span class="s">"NFC composes Alef + Hamza above"</span>, unicodeNFC(<span class="s">"ا"</span> + unicodeChar(0x654)) = <span class="s">"أ"</span>)
+	check(<span class="s">"NFD decomposes Alef with Madda"</span>, unicodeToHex(unicodeNFD(<span class="s">"آ"</span>)) = <span class="s">"U+0627 U+0653"</span>)
+	check(<span class="s">"NFKC of Arabic-Indic digits keeps them"</span>, unicodeNFKC(<span class="s">"٣"</span>) = <span class="s">"٣"</span>)
+
+	? <span class="s">"Search and sorting"</span>
+	check(<span class="s">"Search key: Teh Marbuta"</span>, unicodeArabicSearchKey(<span class="s">"مدرسة"</span>) = unicodeArabicSearchKey(<span class="s">"مدرسه"</span>))
+	check(<span class="s">"Search key: Alef Maksura"</span>, unicodeArabicSearchKey(<span class="s">"مستشفى"</span>) = unicodeArabicSearchKey(<span class="s">"مستشفي"</span>))
+	check(<span class="s">"Search key: Waw with Hamza"</span>, unicodeArabicSearchKey(<span class="s">"سؤال"</span>) = <span class="s">"سوال"</span>)
+	check(<span class="s">"Search key: Yeh with Hamza"</span>, unicodeArabicSearchKey(<span class="s">"شاطئ"</span>) = <span class="s">"شاطي"</span>)
+	check(<span class="s">"Search key: digits"</span>, unicodeArabicSearchKey(<span class="s">"الجزء ٢"</span>) = unicodeArabicSearchKey(<span class="s">"الجزء 2"</span>))
+	check(<span class="s">"Search key: Tashkeel and Tatweel"</span>, unicodeArabicSearchKey(<span class="s">"مَـــدْرَسَةٌ"</span>) = <span class="s">"مدرسه"</span>)
+	check(<span class="s">"Search"</span>, unicodeArabicSearch(<span class="s">"ذَهَبْتُ إِلَى المَدْرَسَةِ"</span>, <span class="s">"المدرسه"</span>) <span class="k">and</span> ! unicodeArabicSearch(<span class="s">"كتاب"</span>, <span class="s">"قلم"</span>))
+	check(<span class="s">"Compare equal"</span>, unicodeArabicCompare(<span class="s">"مَدْرَسَة"</span>, <span class="s">"مدرسه"</span>) = <span class="n">0</span>)
+	check(<span class="s">"Compare order"</span>, unicodeArabicCompare(<span class="s">"باب"</span>, <span class="s">"بيت"</span>) = -<span class="n">1</span> <span class="k">and</span> unicodeArabicCompare(<span class="s">"ياء"</span>, <span class="s">"ألف"</span>) = <span class="n">1</span>)
+	check(<span class="s">"Sort"</span>, listEqual(unicodeArabicSort([<span class="s">"يوم"</span>, <span class="s">"إبرة"</span>, <span class="s">"باب"</span>, <span class="s">"أرض"</span>, <span class="s">"تفاح"</span>]), [<span class="s">"إبرة"</span>, <span class="s">"أرض"</span>, <span class="s">"باب"</span>, <span class="s">"تفاح"</span>, <span class="s">"يوم"</span>]))
+	check(<span class="s">"Sort presentation form"</span>, listEqual(unicodeArabicSort([<span class="s">"ماء"</span>, unicodeChar(0xFEFB) + <span class="s">"عب"</span>, <span class="s">"كتاب"</span>]), [<span class="s">"كتاب"</span>, unicodeChar(0xFEFB) + <span class="s">"عب"</span>, <span class="s">"ماء"</span>]))
+
+	? <span class="s">"Digits"</span>
+	check(<span class="s">"Arabic-Indic digits"</span>, unicodeArabicDigits(<span class="s">"2026"</span>) = <span class="s">"٢٠٢٦"</span>)
+	check(<span class="s">"Persian digits"</span>, unicodePersianDigits(<span class="s">"2026"</span>) = <span class="s">"۲۰۲۶"</span>)
+	check(<span class="s">"ASCII digits"</span>, unicodeAsciiDigits(<span class="s">"٢٠٢٦ ۱۴۰۵"</span>) = <span class="s">"2026 1405"</span>)
+	check(<span class="s">"ASCII digits of other scripts"</span>, unicodeAsciiDigits(<span class="s">"४२ ๙ ７"</span>) = <span class="s">"42 9 7"</span>)
+	check(<span class="s">"Persian to Arabic-Indic"</span>, unicodeArabicDigits(<span class="s">"۱۲۳"</span>) = <span class="s">"١٢٣"</span>)
+	check(<span class="s">"Digit value"</span>, unicodeDigitValue(<span class="s">"٧"</span>) = <span class="n">7</span> <span class="k">and</span> unicodeDigitValue(<span class="s">"۸"</span>) = <span class="n">8</span> <span class="k">and</span> unicodeDigitValue(<span class="s">"ب"</span>) = -<span class="n">1</span>)
+	check(<span class="s">"Digit value of math digits"</span>, unicodeDigitValue(0x1D7D8) = <span class="n">0</span> <span class="k">and</span> unicodeDigitValue(0x1D7E1) = <span class="n">9</span>)
+	check(<span class="s">"Calculation"</span>, number(unicodeAsciiDigits(<span class="s">"١٢٥"</span>)) * <span class="n">4</span> = <span class="n">500</span>)
+
+	? <span class="s">"Characters and properties"</span>
+	check(<span class="s">"Is Arabic"</span>, unicodeIsArabic(<span class="s">"ب"</span>) <span class="k">and</span> unicodeIsArabic(0xFEFB) <span class="k">and</span> ! unicodeIsArabic(<span class="s">"a"</span>))
+	check(<span class="s">"Has Arabic"</span>, unicodeHasArabic(<span class="s">"Ring رينج"</span>) <span class="k">and</span> ! unicodeHasArabic(<span class="s">"Ring"</span>))
+	check(<span class="s">"Arabic char count"</span>, unicodeArabicCharCount(<span class="s">"كتاب book ١"</span>) = <span class="n">5</span>)
+	check(<span class="s">"Bidi class AL"</span>, unicodeBidiClass(<span class="s">"ب"</span>) = <span class="s">"AL"</span>)
+	check(<span class="s">"Bidi class AN"</span>, unicodeBidiClass(<span class="s">"٣"</span>) = <span class="s">"AN"</span>)
+	check(<span class="s">"Bidi class NSM"</span>, unicodeBidiClass(cFatha) = <span class="s">"NSM"</span>)
+	check(<span class="s">"Is RTL"</span>, unicodeIsRTL(<span class="s">"ب"</span>) <span class="k">and</span> unicodeIsRTL(0x200F) <span class="k">and</span> ! unicodeIsRTL(<span class="s">"a"</span>) <span class="k">and</span> ! unicodeIsRTL(<span class="s">"٣"</span>))
+	check(<span class="s">"Category of letters and marks"</span>, unicodeCategory(<span class="s">"ب"</span>) = <span class="s">"Lo"</span> <span class="k">and</span> unicodeCategory(cShadda) = <span class="s">"Mn"</span>)
+	check(<span class="s">"Category of Tatweel"</span>, unicodeCategory(<span class="s">"ـ"</span>) = <span class="s">"Lm"</span>)
+	check(<span class="s">"Arabic letter is a letter"</span>, unicodeIsLetter(<span class="s">"ب"</span>) <span class="k">and</span> ! unicodeIsMark(<span class="s">"ب"</span>))
+	check(<span class="s">"Arabic mark is a mark"</span>, unicodeIsMark(cSukun) <span class="k">and</span> ! unicodeIsLetter(cSukun))
+	check(<span class="s">"Arabic digit is a digit"</span>, unicodeIsDigit(<span class="s">"٣"</span>) <span class="k">and</span> unicodeIsNumber(<span class="s">"٣"</span>))
+	check(<span class="s">"Arabic punctuation"</span>, unicodeIsPunct(<span class="s">"،"</span>) <span class="k">and</span> unicodeIsPunct(<span class="s">"؟"</span>) <span class="k">and</span> unicodeIsPunct(<span class="s">"؛"</span>))
+	check(<span class="s">"No letter case"</span>, unicodeUpper(<span class="s">"كتاب"</span>) = <span class="s">"كتاب"</span> <span class="k">and</span> unicodeLower(<span class="s">"كتاب"</span>) = <span class="s">"كتاب"</span> <span class="k">and</span> ! unicodeIsUpper(<span class="s">"ب"</span>))
+
+	? <span class="s">"Graphemes, width and words"</span>
+	check(<span class="s">"Grapheme with two marks"</span>, unicodeGraphemeCount(<span class="s">"رَّ"</span>) = <span class="n">1</span> <span class="k">and</span> unicodeLength(<span class="s">"رَّ"</span>) = <span class="n">3</span>)
+	check(<span class="s">"Graphemes of a word"</span>, listEqual(unicodeGraphemes(<span class="s">"كَتَبَ"</span>), [<span class="s">"كَ"</span>, <span class="s">"تَ"</span>, <span class="s">"بَ"</span>]))
+	check(<span class="s">"Graphemes of Basmala"</span>, unicodeGraphemeCount(cBasmala) = <span class="n">22</span> <span class="k">and</span> unicodeLength(cBasmala) = <span class="n">38</span>)
+	check(<span class="s">"Width ignores marks"</span>, unicodeWidth(cKnowledge) = <span class="n">9</span> <span class="k">and</span> unicodeWidth(<span class="s">"العلم نور"</span>) = <span class="n">9</span>)
+	check(<span class="s">"Reverse keeps the marks"</span>, unicodeReverse(<span class="s">"كَتَبَ"</span>) = <span class="s">"بَتَكَ"</span>)
+	check(<span class="s">"SubString by characters"</span>, unicodeSubStr(<span class="s">"كَتَبَ"</span>, <span class="n">2</span>, <span class="n">1</span>) = <span class="s">"تَ"</span>)
+	check(<span class="s">"Words with Arabic punctuation"</span>, listEqual(unicodeWords(<span class="s">"العلم نورٌ، والجهل ظلام؛ هل تقرأ؟"</span>), [<span class="s">"العلم"</span>, <span class="s">"نورٌ"</span>, <span class="s">"والجهل"</span>, <span class="s">"ظلام"</span>, <span class="s">"هل"</span>, <span class="s">"تقرأ"</span>]))
+	check(<span class="s">"Word count"</span>, unicodeWordCount(cBasmala) = <span class="n">4</span>)
+	check(<span class="s">"Wrap Arabic text"</span>, listEqual(unicodeWrap(<span class="s">"العلم نور والجهل ظلام"</span>, <span class="n">10</span>), [<span class="s">"العلم نور"</span>, <span class="s">"والجهل"</span>, <span class="s">"ظلام"</span>]))
+	check(<span class="s">"Wrap ignores marks width"</span>, len(unicodeWrap(cKnowledge, <span class="n">9</span>)) = <span class="n">1</span>)
+	check(<span class="s">"Truncate keeps marks"</span>, unicodeTruncate(<span class="s">"كَتَبَ"</span>, <span class="n">2</span>) = <span class="s">"كَتَ"</span>)
+	check(<span class="s">"Pad by width"</span>, unicodePadRight(cKnowledge, <span class="n">11</span>) = cKnowledge + <span class="s">"  "</span>)
+
+	? <span class="s">"Trim, find and replace"</span>
+	check(<span class="s">"Trim Arabic text"</span>, unicodeTrim(unicodeChar(0x3000) + <span class="s">" نص عربي "</span> + nl) = <span class="s">"نص عربي"</span>)
+	check(<span class="s">"Find a word"</span>, unicodeFind(<span class="s">"العلم نور والجهل ظلام"</span>, <span class="s">"نور"</span>) = <span class="n">7</span>)
+	check(<span class="s">"Find doesn't split a letter and its marks"</span>, unicodeFind(<span class="s">"كَتَبَ"</span>, <span class="s">"ك"</span>) = <span class="n">0</span> <span class="k">and</span> unicodeFind(<span class="s">"كَتَبَ"</span>, <span class="s">"كَ"</span>) = <span class="n">1</span>)
+	check(<span class="s">"Replace a word"</span>, unicodeReplace(<span class="s">"العلم نور"</span>, <span class="s">"نور"</span>, <span class="s">"ضياء"</span>) = <span class="s">"العلم ضياء"</span>)
+	check(<span class="s">"Replace doesn't split a letter and its marks"</span>, unicodeReplace(<span class="s">"كَتَبَ"</span>, <span class="s">"ت"</span>, <span class="s">"د"</span>) = <span class="s">"كَتَبَ"</span>)
+	check(<span class="s">"Map characters"</span>, unicodeMapChars(<span class="s">"كتاب"</span>, [[0x643, <span class="s">"ك"</span>], [0x627, -<span class="n">1</span>]]) = <span class="s">"كتب"</span>)
+	check(<span class="s">"Count in ranges"</span>, unicodeCountInRanges(<span class="s">"abc كتاب"</span>, [[0x600, 0x6FF]]) = <span class="n">4</span>)
+	check(<span class="s">"Remove ignorable (RLM)"</span>, unicodeRemoveIgnorable(unicodeChar(0x200F) + <span class="s">"نص"</span>) = <span class="s">"نص"</span>)
+	check(<span class="s">"Slug of Arabic text"</span>, unicodeSlug(<span class="s">"الْعِلْمُ نُورٌ!"</span>) = <span class="s">"العلم-نور"</span>)
+
+	? <span class="s">"UnicodeString class"</span>
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"الصَّفْحَةُ ١٢"</span>)
+	check(<span class="s">"hasArabic"</span>, oText.<span class="f">hasArabic</span>())
+	check(<span class="s">"toAsciiDigits"</span>, oText.<span class="f">toAsciiDigits</span>().<span class="f">value</span>() = <span class="s">"الصَّفْحَةُ 12"</span>)
+	check(<span class="s">"arabicStripTashkeel"</span>, oText.<span class="f">arabicStripTashkeel</span>().<span class="f">value</span>() = <span class="s">"الصفحة 12"</span>)
+	check(<span class="s">"toArabicDigits"</span>, oText.<span class="f">toArabicDigits</span>().<span class="f">value</span>() = <span class="s">"الصفحة ١٢"</span>)
+	oShaped = <span class="k">new</span> <span class="t">UnicodeString</span>(unicodeChar(0xFEFB) + <span class="s">"عـــب"</span>)
+	check(<span class="s">"arabicNormalize"</span>, oShaped.<span class="f">arabicNormalize</span>().<span class="f">value</span>() = <span class="s">"لاعب"</span>)
+
+	? <span class="s">"Errors"</span>
+	check(<span class="s">"Map pair without a target"</span>, raisesError(<span class="s">'unicodeMapChars("a", [[97]])'</span>))
+	check(<span class="s">"Map pair with a surrogate"</span>, raisesError(<span class="s">'unicodeMapChars("a", [[0xD800, 97]])'</span>))
+	check(<span class="s">"Map pair with a bad target"</span>, raisesError(<span class="s">'unicodeMapChars("a", [[97, 0x110000]])'</span>))
+	check(<span class="s">"Count ranges with a bad range"</span>, raisesError(<span class="s">'unicodeCountInRanges("a", [[1]])'</span>))
+	check(<span class="s">"Digit value out of range"</span>, raisesError(<span class="s">"unicodeDigitValue(-1)"</span>))
+	check(<span class="s">"Invalid UTF-8"</span>, raisesError(<span class="s">'unicodeArabicNormalize("ب" + char(0xFF))'</span>))
+
+	? <span class="s">""</span>
+	? <span class="s">"Passed: "</span> + nArabicTestsPassed + <span class="s">"  Failed: "</span> + nArabicTestsFailed
+
+<span class="k">func</span> <span class="f">check</span> cName, lResult
+	<span class="k">if</span> lResult
+		nArabicTestsPassed++
+		? <span class="s">"  [PASS] "</span> + cName
+	<span class="k">else</span>
+		nArabicTestsFailed++
+		? <span class="s">"  [FAIL] "</span> + cName
+	<span class="k">ok</span>
+
+<span class="k">func</span> <span class="f">listEqual</span> aList1, aList2
+	nSize = len(aList1)
+	<span class="k">if</span> nSize != len(aList2)
+		<span class="k">return</span> <span class="k">False</span>
+	<span class="k">ok</span>
+	<span class="k">for</span> nItem = <span class="n">1</span> <span class="k">to</span> nSize
+		<span class="k">if</span> aList1[nItem] != aList2[nItem]
+			<span class="k">return</span> <span class="k">False</span>
+		<span class="k">ok</span>
+	<span class="k">next</span>
+	<span class="k">return</span> <span class="k">True</span>
+
+<span class="k">func</span> <span class="f">raisesError</span> cCode
+	<span class="c"># eval() is used because a "call" instruction that runs different functions can call the wrong one</span>
+	<span class="k">try</span>
+		eval(cCode)
+	<span class="k">catch</span>
+		<span class="k">return</span> <span class="k">True</span>
+	<span class="k">done</span>
+	<span class="k">return</span> <span class="k">False</span></code></pre></div></details>
+<h3 id="p-samples-test28arabicshapingring">test28_arabic_shaping.ring<a class="anchor" href="#p-samples-test28arabicshapingring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test28_arabic_shaping.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test28_arabic_shaping.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Arabic shaping: presentation forms and Lam-Alef ligatures</span>
+<span class="c"># For renderers that draw each codepoint alone (game engines, simple PDF writers)</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># The four forms of the letters (the table is built from the Unicode data)</span>
+	aLetters = [<span class="s">"ب"</span>, <span class="s">"ج"</span>, <span class="s">"س"</span>, <span class="s">"ع"</span>, <span class="s">"ه"</span>, <span class="s">"ي"</span>, <span class="s">"ا"</span>, <span class="s">"د"</span>, <span class="s">"ر"</span>, <span class="s">"و"</span>, <span class="s">"ء"</span>, <span class="s">"پ"</span>, <span class="s">"گ"</span>, <span class="s">"ی"</span>]
+	? unicodePadRight(<span class="s">"Letter"</span>, <span class="n">8</span>) + unicodePadRight(<span class="s">"Joining"</span>, <span class="n">10</span>) + unicodePadRight(<span class="s">"Isolated"</span>, <span class="n">10</span>) +
+	  unicodePadRight(<span class="s">"Final"</span>, <span class="n">10</span>) + unicodePadRight(<span class="s">"Initial"</span>, <span class="n">10</span>) + <span class="s">"Medial"</span>
+	? copy(<span class="s">"-"</span>, <span class="n">58</span>)
+	aJoiningNames = [<span class="s">"None"</span>, <span class="s">"Right"</span>, <span class="s">"Dual"</span>, <span class="s">"Causing"</span>, <span class="s">"Transparent"</span>]
+	nCount = len(aLetters)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cLetter = aLetters[x]
+		cLine = unicodePadRight(cLetter, <span class="n">8</span>) + unicodePadRight(aJoiningNames[unicodeArabicJoiningType(cLetter) + <span class="n">1</span>], <span class="n">10</span>)
+		<span class="k">for</span> nForm = UNICODE_FORM_ISOLATED <span class="k">to</span> UNICODE_FORM_MEDIAL
+			nCode = unicodeArabicForm(cLetter, nForm)
+			<span class="k">if</span> nCode = <span class="n">0</span>
+				cLine += unicodePadRight(<span class="s">"-"</span>, <span class="n">10</span>)
+			<span class="k">else</span>
+				cLine += unicodePadRight(unicodeToHex(unicodeChar(nCode)), <span class="n">10</span>)
+			<span class="k">ok</span>
+		<span class="k">next</span>
+		? cLine
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Shaping words: each letter gets the form that connects it to its neighbors</span>
+	aWords = [<span class="s">"مرحبا"</span>, <span class="s">"سلام"</span>, <span class="s">"الله"</span>, <span class="s">"علاقة"</span>, <span class="s">"لأن"</span>, <span class="s">"كَتَبَ"</span>, <span class="s">"بـــاب"</span>, <span class="s">"پیچ"</span>]
+	nCount = len(aWords)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? unicodePadRight(aWords[x], <span class="n">8</span>) + unicodePadRight(unicodeToHex(aWords[x]), <span class="n">44</span>) + <span class="s">" =&gt;"</span>
+		? <span class="s">"        "</span> + unicodeToHex(unicodeArabicShape(aWords[x]))
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Shaping keeps the text: NFKC gives back the letters</span>
+	cText = <span class="s">"مرحبا بالعالم"</span>
+	cShaped = unicodeArabicShape(cText)
+	? <span class="s">"Shaped text      : "</span> + cShaped
+	? <span class="s">"Codepoints       : "</span> + unicodeLength(cText) + <span class="s">" =&gt; "</span> + unicodeLength(cShaped)
+	? <span class="s">"NFKC gives back  : "</span> + (unicodeNFKC(cShaped) = cText)
+	? <span class="s">"Normalize equals : "</span> + (unicodeArabicNormalize(cShaped) = unicodeArabicNormalize(cText))</code></pre></div></details>
+<h3 id="p-samples-test29bidivisualring">test29_bidi_visual.ring<a class="anchor" href="#p-samples-test29bidivisualring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test29_bidi_visual.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test29_bidi_visual.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Bidirectional text: from logical order (the order of reading) to visual order (left to right on the screen)</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	<span class="c"># The codepoints show the order without depending on how the terminal displays them</span>
+	aTexts = [
+		<span class="s">"Ring"</span>,
+		<span class="s">"مرحبا"</span>,
+		<span class="s">"Ring لغة برمجة"</span>,
+		<span class="s">"لغة Ring للبرمجة"</span>,
+		<span class="s">"السعر 120 ريال"</span>,
+		<span class="s">"السعر ١٢٠ ريال"</span>,
+		<span class="s">"خصم 10%"</span>,
+		<span class="s">"نص (مثال) [1]"</span>,
+		<span class="s">"كَتَبَ"</span>
+	]
+	nCount = len(aTexts)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		cText = aTexts[x]
+		? <span class="s">"Logical : "</span> + unicodeToHex(cText)
+		? <span class="s">"Visual  : "</span> + unicodeToHex(unicodeBidiVisual(cText))
+		? <span class="s">""</span>
+	<span class="k">next</span>
+
+	<span class="c"># The direction of a line comes from its first strong character, or it can be given</span>
+	cText = <span class="s">"123 abc"</span>
+	? <span class="s">"Auto : "</span> + unicodeBidiVisual(cText)
+	? <span class="s">"RTL  : "</span> + unicodeBidiVisualDirection(cText, UNICODE_DIRECTION_RTL)
+	? <span class="s">"LTR  : "</span> + unicodeBidiVisualDirection(<span class="s">"مرحبا"</span>, UNICODE_DIRECTION_LTR) + <span class="s">"  (one RTL run is reversed in any direction)"</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Each line is reordered alone</span>
+	cLines = <span class="s">"Line 1: English"</span> + nl + <span class="s">"السطر 2: عربي"</span> + nl + <span class="s">"Line 3"</span>
+	aVisual = str2list(unicodeBidiVisual(cLines))
+	nCount = len(aVisual)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"Line "</span> + x + <span class="s">" : "</span> + unicodeToHex(aVisual[x])
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># The marks stay after their letters, and the brackets are mirrored in right-to-left text</span>
+	cText = <span class="s">"(كَتَبَ)"</span>
+	? <span class="s">"Logical : "</span> + unicodeToHex(cText)
+	? <span class="s">"Visual  : "</span> + unicodeToHex(unicodeBidiVisual(cText))</code></pre></div></details>
+<h3 id="p-samples-test30arabicterminalring">test30_arabic_terminal.ring<a class="anchor" href="#p-samples-test30arabicterminalring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test30_arabic_terminal.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test30_arabic_terminal.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Printing Arabic text in terminals that don't support right-to-left text (like Windows Terminal)</span>
+<span class="c"># unicodeArabicConsole() shapes the letters, puts the text in visual order, and avoids the false</span>
+<span class="c"># Lam-Alef ligatures that these terminals make (for game engines use unicodeArabicVisual())</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupVisualConsole()
+
+	? <span class="s">"Logical order (correct only in terminals that support right-to-left text):"</span>
+	? <span class="s">"   مرحبا بالعالم"</span>
+	? <span class="s">"Visual order (correct in terminals that don't reorder right-to-left text):"</span>
+	? <span class="s">"   "</span> + unicodeArabicConsole(<span class="s">"مرحبا بالعالم"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># Right aligned lines in a box (right-to-left text starts on the right)</span>
+	cParagraph = <span class="s">"لغة رينج هي لغة برمجة عملية متعددة الأغراض، تدعم البرمجة الإجرائية والكائنية والوظيفية."</span>
+	nWidth = <span class="n">30</span>
+	aLines = unicodeArabicConsoleWrap(cParagraph, nWidth)
+	? <span class="s">"+"</span> + copy(<span class="s">"-"</span>, nWidth + <span class="n">2</span>) + <span class="s">"+"</span>
+	nCount = len(aLines)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"| "</span> + unicodePadLeft(aLines[x], nWidth) + <span class="s">" |"</span>
+	<span class="k">next</span>
+	? <span class="s">"+"</span> + copy(<span class="s">"-"</span>, nWidth + <span class="n">2</span>) + <span class="s">"+"</span>
+	? <span class="s">""</span>
+
+	<span class="c"># A table with an Arabic column</span>
+	aRows = [
+		[<span class="s">"1"</span>, <span class="s">"Book"</span>, <span class="s">"كتاب"</span>],
+		[<span class="s">"2"</span>, <span class="s">"Pen"</span>, <span class="s">"قلم"</span>],
+		[<span class="s">"3"</span>, <span class="s">"School"</span>, <span class="s">"مدرسة"</span>],
+		[<span class="s">"4"</span>, <span class="s">"Library"</span>, <span class="s">"مكتبة"</span>]
+	]
+	? <span class="s">"| No | English  | "</span> + unicodePadLeft(unicodeArabicConsole(<span class="s">"عربي"</span>), <span class="n">8</span>) + <span class="s">" |"</span>
+	? <span class="s">"|----|----------|----------|"</span>
+	nCount = len(aRows)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		? <span class="s">"| "</span> + unicodePadRight(aRows[x][<span class="n">1</span>], <span class="n">2</span>) + <span class="s">" | "</span> + unicodePadRight(aRows[x][<span class="n">2</span>], <span class="n">8</span>) + <span class="s">" | "</span> +
+		  unicodePadLeft(unicodeArabicConsole(aRows[x][<span class="n">3</span>]), <span class="n">8</span>) + <span class="s">" |"</span>
+	<span class="k">next</span>
+	? <span class="s">""</span>
+
+	<span class="c"># Mixed text and numbers</span>
+	? unicodeArabicConsole(<span class="s">"الإصدار 1.28 من لغة Ring"</span>)
+	? unicodeArabicConsole(<span class="s">"السعر: ١٢٠ ريال (شامل الضريبة)"</span>)
+	? <span class="s">""</span>
+
+	<span class="c"># Words where Alef comes before Lam (visual order puts a Lam form before the Alef)</span>
+	? unicodeArabicConsole(<span class="s">"بالعالم فالكتاب كالقمر سالم مآل وإلى عالم"</span>)
+	? unicodeArabicConsole(<span class="s">"لا سلام الأول إلى لأن"</span>)</code></pre></div></details>
+<h3 id="p-samples-test31fromutf8libring">test31_from_utf8lib.ring<a class="anchor" href="#p-samples-test31fromutf8libring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test31_from_utf8lib.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test31_from_utf8lib.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Moving from UTF8Lib (ringutf8.ring) to UTF8ProcLib: the functions that do the same work</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	cText = <span class="s">"Ring رينج 😀"</span>
+
+	showRow(<span class="s">"utf8Decode(text)"</span>, <span class="s">"unicodeCodepoints(cStr)"</span>, joinNumbers(unicodeCodepoints(cText)))
+	showRow(<span class="s">"utf8Encode(codepoints)"</span>, <span class="s">"unicodeFromCodepoints(aCodes)"</span>, unicodeFromCodepoints([0x52, 0x69, 0x6E, 0x67]))
+	showRow(<span class="s">"utf8Char(cp)"</span>, <span class="s">"unicodeChar(nCode)"</span>, unicodeChar(0x628))
+	showRow(<span class="s">"utf8Len(text)"</span>, <span class="s">"unicodeLength(cStr) / unicodeGraphemeCount(cStr)"</span>, <span class="s">""</span> + unicodeLength(cText) + <span class="s">" / "</span> + unicodeGraphemeCount(cText))
+	showRow(<span class="s">"utf8Sub(text, start, count)"</span>, <span class="s">"unicodeSubStr(cStr, nStart, nCount)"</span>, unicodeSubStr(cText, <span class="n">6</span>, <span class="n">4</span>))
+	showRow(<span class="s">"utf8Reverse(text)"</span>, <span class="s">"unicodeReverse(cStr)"</span>, unicodeReverse(<span class="s">"abc"</span>))
+	showRow(<span class="s">"utf8Code(text, pos)"</span>, <span class="s">"unicodeCodepoints(cStr)[nPos]"</span>, <span class="s">""</span> + unicodeCodepoints(cText)[<span class="n">6</span>])
+	showRow(<span class="s">"utf8Bytes(cp)"</span>, <span class="s">"len(unicodeChar(nCode))"</span>, <span class="s">""</span> + len(unicodeChar(0x1F600)))
+	showRow(<span class="s">"utf8Valid(text)"</span>, <span class="s">"unicodeIsValid(cStr)"</span>, <span class="s">""</span> + unicodeIsValid(cText))
+	showRow(<span class="s">"utf8IsArabic(cp)"</span>, <span class="s">"unicodeIsArabic(vChar)"</span>, <span class="s">""</span> + unicodeIsArabic(0x628))
+	showRow(<span class="s">"utf8IsArabicLetter(cp)"</span>, <span class="s">"unicodeIsArabic(vChar) and unicodeIsLetter(vChar)"</span>, <span class="s">""</span> + (unicodeIsArabic(<span class="s">"ب"</span>) <span class="k">and</span> unicodeIsLetter(<span class="s">"ب"</span>)))
+	showRow(<span class="s">"utf8IsArabicDiacritic(cp)"</span>, <span class="s">"unicodeIsArabic(vChar) and unicodeIsMark(vChar)"</span>, <span class="s">""</span> + (unicodeIsArabic(0x64E) <span class="k">and</span> unicodeIsMark(0x64E)))
+	showRow(<span class="s">"utf8IsLatin(cp)"</span>, <span class="s">"unicodeScript(vChar) = "</span> + <span class="s">'"Latin"'</span>, <span class="s">""</span> + (unicodeScript(<span class="s">"é"</span>) = <span class="s">"Latin"</span>))
+	showRow(<span class="s">"utf8IsDigit(cp)"</span>, <span class="s">"unicodeIsDigit(vChar) (all the scripts)"</span>, <span class="s">""</span> + unicodeIsDigit(<span class="s">"٣"</span>))
+	showRow(<span class="s">"utf8IsArabicDigit(cp)"</span>, <span class="s">"unicodeIsDigit(vChar) and unicodeIsArabic(vChar)"</span>, <span class="s">""</span> + (unicodeIsDigit(<span class="s">"٣"</span>) <span class="k">and</span> unicodeIsArabic(<span class="s">"٣"</span>)))
+	showRow(<span class="s">"utf8IsSpace(cp)"</span>, <span class="s">"unicodeIsSpace(vChar)"</span>, <span class="s">""</span> + unicodeIsSpace(0x3000))
+	showRow(<span class="s">"utf8IsCJK(cp)"</span>, <span class="s">"unicodeIsCJK(vChar)"</span>, <span class="s">""</span> + unicodeIsCJK(<span class="s">"日"</span>))
+	showRow(<span class="s">"utf8IsRTL(cp)"</span>, <span class="s">"unicodeIsRTL(vChar)"</span>, <span class="s">""</span> + unicodeIsRTL(<span class="s">"ب"</span>))
+	showRow(<span class="s">"arabicGetForm(cp, form)"</span>, <span class="s">"unicodeArabicForm(vChar, nForm)"</span>, unicodeToHex(unicodeChar(unicodeArabicForm(<span class="s">"ب"</span>, UNICODE_FORM_INITIAL))))
+	showRow(<span class="s">"arabicGetJoinType(cp)"</span>, <span class="s">"unicodeArabicJoiningType(vChar)"</span>, <span class="s">""</span> + unicodeArabicJoiningType(<span class="s">"ب"</span>))
+	showRow(<span class="s">"arabicShape(text)"</span>, <span class="s">"unicodeArabicShape(cStr)"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"سلام"</span>)))
+	showRow(<span class="s">"arabicShapeOnly(text)"</span>, <span class="s">"unicodeArabicShape(cStr)"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"لا"</span>)))
+	showRow(<span class="s">"bidiReorder(text)"</span>, <span class="s">"unicodeBidiVisual(cStr)"</span>, unicodeToHex(unicodeBidiVisual(<span class="s">"ab بت"</span>)))
+	showRow(<span class="s">"arabicReverse(text)"</span>, <span class="s">"unicodeReverse(cStr) (keeps the marks after the letters)"</span>, unicodeToHex(unicodeReverse(<span class="s">"بَت"</span>)))
+	showRow(<span class="s">"arabicProcess(text)"</span>, <span class="s">"unicodeArabicConsole(cStr) (terminals)"</span>, unicodeToHex(unicodeArabicConsole(<span class="s">"سلام"</span>)))
+	showRow(<span class="s">"arabicShapeForGame(text)"</span>, <span class="s">"unicodeArabicVisual(cStr)"</span>, unicodeToHex(unicodeArabicVisual(<span class="s">"سلام"</span>)))
+	showRow(<span class="s">"utf8ToHex(text)"</span>, <span class="s">"unicodeToHexBytes(cStr)"</span>, unicodeToHexBytes(<span class="s">"€"</span>))
+	showRow(<span class="s">"utf8CodepointsToHex(codepoints)"</span>, <span class="s">"unicodeToHex(cStr)"</span>, unicodeToHex(<span class="s">"€"</span>))
+	showRow(<span class="s">"utf8PrintInfo(text)"</span>, <span class="s">"? unicodeInfo(cStr)"</span>, <span class="s">""</span>)
+	? unicodeInfo(<span class="s">"بَ😀"</span>)
+
+<span class="k">func</span> <span class="f">showRow</span> cOld, cNew, cResult
+	? unicodePadRight(cOld, <span class="n">34</span>) + unicodePadRight(cNew, <span class="n">60</span>) + cResult
+
+<span class="k">func</span> <span class="f">joinNumbers</span> aList
+	cResult = <span class="s">""</span>
+	nCount = len(aList)
+	<span class="k">for</span> x = <span class="n">1</span> <span class="k">to</span> nCount
+		<span class="k">if</span> x &gt; <span class="n">1</span>
+			cResult += <span class="s">" "</span>
+		<span class="k">ok</span>
+		cResult += aList[x]
+	<span class="k">next</span>
+	<span class="k">return</span> cResult</code></pre></div></details>
+<h3 id="p-samples-test32shapingbidiunittestsring">test32_shaping_bidi_unit_tests.ring<a class="anchor" href="#p-samples-test32shapingbidiunittestsring">#</a></h3>
+<details open class="src"><summary>samples/UsingUTF8Proc/test32_shaping_bidi_unit_tests.ring</summary><div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>samples/UsingUTF8Proc/test32_shaping_bidi_unit_tests.ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="c"># Unit tests for Arabic shaping, visual order, scripts and the utility functions</span>
+
+<span class="k">load</span> <span class="s">"utf8proclib.ring"</span>
+
+nShapingTestsPassed = <span class="n">0</span>
+nShapingTestsFailed = <span class="n">0</span>
+
+<span class="k">func</span> <span class="f">main</span>
+	unicodeSetupConsole()
+
+	? <span class="s">"Joining types and forms"</span>
+	check(<span class="s">"Dual joining (Beh)"</span>, unicodeArabicJoiningType(<span class="s">"ب"</span>) = UNICODE_JOIN_DUAL)
+	check(<span class="s">"Right joining (Alef, Dal, Reh, Waw)"</span>, unicodeArabicJoiningType(<span class="s">"ا"</span>) = UNICODE_JOIN_RIGHT <span class="k">and</span> unicodeArabicJoiningType(<span class="s">"د"</span>) = UNICODE_JOIN_RIGHT <span class="k">and</span>
+	      unicodeArabicJoiningType(<span class="s">"ر"</span>) = UNICODE_JOIN_RIGHT <span class="k">and</span> unicodeArabicJoiningType(<span class="s">"و"</span>) = UNICODE_JOIN_RIGHT)
+	check(<span class="s">"Non joining (Hamza, Latin, ZWNJ)"</span>, unicodeArabicJoiningType(<span class="s">"ء"</span>) = UNICODE_JOIN_NONE <span class="k">and</span> unicodeArabicJoiningType(<span class="s">"a"</span>) = UNICODE_JOIN_NONE <span class="k">and</span>
+	      unicodeArabicJoiningType(0x200C) = UNICODE_JOIN_NONE)
+	check(<span class="s">"Join causing (Tatweel, ZWJ)"</span>, unicodeArabicJoiningType(<span class="s">"ـ"</span>) = UNICODE_JOIN_CAUSING <span class="k">and</span> unicodeArabicJoiningType(0x200D) = UNICODE_JOIN_CAUSING)
+	check(<span class="s">"Transparent (Tashkeel)"</span>, unicodeArabicJoiningType(0x64E) = UNICODE_JOIN_TRANSPARENT <span class="k">and</span> unicodeArabicJoiningType(0x651) = UNICODE_JOIN_TRANSPARENT)
+	check(<span class="s">"Persian letters are dual joining"</span>, unicodeArabicJoiningType(<span class="s">"پ"</span>) = UNICODE_JOIN_DUAL <span class="k">and</span> unicodeArabicJoiningType(<span class="s">"ی"</span>) = UNICODE_JOIN_DUAL)
+	check(<span class="s">"Forms of Beh"</span>, unicodeArabicForm(<span class="s">"ب"</span>, UNICODE_FORM_ISOLATED) = 0xFE8F <span class="k">and</span> unicodeArabicForm(<span class="s">"ب"</span>, UNICODE_FORM_FINAL) = 0xFE90 <span class="k">and</span>
+	      unicodeArabicForm(<span class="s">"ب"</span>, UNICODE_FORM_INITIAL) = 0xFE91 <span class="k">and</span> unicodeArabicForm(<span class="s">"ب"</span>, UNICODE_FORM_MEDIAL) = 0xFE92)
+	check(<span class="s">"Alef has no initial form"</span>, unicodeArabicForm(<span class="s">"ا"</span>, UNICODE_FORM_INITIAL) = <span class="n">0</span> <span class="k">and</span> unicodeArabicForm(<span class="s">"ا"</span>, UNICODE_FORM_FINAL) = 0xFE8E)
+	check(<span class="s">"Forms of composed letters (Alef with Madda)"</span>, unicodeArabicForm(<span class="s">"آ"</span>, UNICODE_FORM_ISOLATED) = 0xFE81)
+	check(<span class="s">"No forms for Latin letters"</span>, unicodeArabicForm(<span class="s">"a"</span>, UNICODE_FORM_ISOLATED) = <span class="n">0</span>)
+	check(<span class="s">"Form number out of range"</span>, unicodeArabicForm(<span class="s">"ب"</span>, <span class="n">9</span>) = <span class="n">0</span>)
+
+	? <span class="s">"Shaping"</span>
+	check(<span class="s">"Initial, final, initial, medial, final"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"مرحبا"</span>)) = <span class="s">"U+FEE3 U+FEAE U+FEA3 U+FE92 U+FE8E"</span>)
+	check(<span class="s">"Lam-Alef final"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"سلام"</span>)) = <span class="s">"U+FEB3 U+FEFC U+FEE1"</span>)
+	check(<span class="s">"Lam-Alef with Hamza isolated"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"لأن"</span>)) = <span class="s">"U+FEF7 U+FEE5"</span>)
+	check(<span class="s">"Lam-Alef with Madda and with Hamza below"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"لآ لإ"</span>)) = <span class="s">"U+FEF5 U+0020 U+FEF9"</span>)
+	check(<span class="s">"Lam Lam Heh (no ligature)"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"الله"</span>)) = <span class="s">"U+FE8D U+FEDF U+FEE0 U+FEEA"</span>)
+	check(<span class="s">"Tashkeel is kept and skipped"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"كَتَبَ"</span>)) = <span class="s">"U+FEDB U+064E U+FE98 U+064E U+FE90 U+064E"</span>)
+	check(<span class="s">"Mark between Lam and Alef"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"لَا"</span>)) = <span class="s">"U+FEFB U+064E"</span>)
+	check(<span class="s">"Tatweel joins"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"بـ"</span>)) = <span class="s">"U+FE91 U+0640"</span>)
+	check(<span class="s">"ZWJ joins"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"ب"</span> + unicodeChar(0x200D))) = <span class="s">"U+FE91 U+200D"</span>)
+	check(<span class="s">"ZWNJ doesn't join"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"ب"</span> + unicodeChar(0x200C) + <span class="s">"ب"</span>)) = <span class="s">"U+FE8F U+200C U+FE8F"</span>)
+	check(<span class="s">"Words are shaped alone"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"ب ب"</span>)) = <span class="s">"U+FE8F U+0020 U+FE8F"</span>)
+	check(<span class="s">"Persian"</span>, unicodeToHex(unicodeArabicShape(<span class="s">"پیچ"</span>)) = <span class="s">"U+FB58 U+FBFF U+FB7B"</span>)
+	check(<span class="s">"Latin text is not changed"</span>, unicodeArabicShape(<span class="s">"Ring 1.28"</span>) = <span class="s">"Ring 1.28"</span>)
+	check(<span class="s">"Empty string"</span>, unicodeArabicShape(<span class="s">""</span>) = <span class="s">""</span>)
+	check(<span class="s">"NFKC gives back the letters"</span>, unicodeNFKC(unicodeArabicShape(<span class="s">"مرحبا بالعالم"</span>)) = <span class="s">"مرحبا بالعالم"</span>)
+	check(<span class="s">"Shaping invalid UTF-8 raises an error"</span>, raisesError(<span class="s">'unicodeArabicShape("ب" + char(0xFF))'</span>))
+
+	? <span class="s">"Visual order"</span>
+	check(<span class="s">"LTR text"</span>, unicodeBidiVisual(<span class="s">"Ring 1.28"</span>) = <span class="s">"Ring 1.28"</span>)
+	check(<span class="s">"RTL text is reversed"</span>, unicodeBidiVisual(<span class="s">"ابت"</span>) = <span class="s">"تبا"</span>)
+	check(<span class="s">"Marks stay after their letters"</span>, unicodeToHex(unicodeBidiVisual(<span class="s">"بَت"</span>)) = <span class="s">"U+062A U+0628 U+064E"</span>)
+	check(<span class="s">"Numbers keep their order in RTL text"</span>, unicodeBidiVisual(<span class="s">"رقم 120"</span>) = <span class="s">"120 مقر"</span>)
+	check(<span class="s">"Arabic-Indic numbers keep their order"</span>, unicodeBidiVisual(<span class="s">"رقم ١٢٠"</span>) = <span class="s">"١٢٠ مقر"</span>)
+	<span class="c"># After Arabic letters the digits are Arabic numbers (rule W2), so % is neutral and goes to the left (like in browsers)</span>
+	check(<span class="s">"Percent sign after Arabic letters"</span>, unicodeBidiVisual(<span class="s">"خصم 10%"</span>) = <span class="s">"%10 مصخ"</span>)
+	check(<span class="s">"Percent sign in LTR text"</span>, unicodeBidiVisual(<span class="s">"10% off"</span>) = <span class="s">"10% off"</span>)
+	check(<span class="s">"Decimal number"</span>, unicodeBidiVisual(<span class="s">"العدد 1.5"</span>) = <span class="s">"1.5 ددعلا"</span>)
+	check(<span class="s">"Latin word in RTL text"</span>, unicodeBidiVisual(<span class="s">"لغة Ring للبرمجة"</span>) = <span class="s">"ةجمربلل Ring ةغل"</span>)
+	check(<span class="s">"Arabic word in LTR text"</span>, unicodeBidiVisual(<span class="s">"Ring لغة"</span>) = <span class="s">"Ring ةغل"</span>)
+	check(<span class="s">"Brackets are mirrored"</span>, unicodeBidiVisual(<span class="s">"(نص)"</span>) = <span class="s">"(صن)"</span>)
+	check(<span class="s">"Lines are reordered alone"</span>, unicodeBidiVisual(<span class="s">"ab"</span> + nl + <span class="s">"بت"</span>) = <span class="s">"ab"</span> + nl + <span class="s">"تب"</span>)
+	check(<span class="s">"CR LF is kept"</span>, unicodeBidiVisual(<span class="s">"بت"</span> + char(<span class="n">13</span>) + char(<span class="n">10</span>) + <span class="s">"ab"</span>) = <span class="s">"تب"</span> + char(<span class="n">13</span>) + char(<span class="n">10</span>) + <span class="s">"ab"</span>)
+	check(<span class="s">"Forced RTL direction"</span>, unicodeBidiVisualDirection(<span class="s">"123 abc"</span>, UNICODE_DIRECTION_RTL) = <span class="s">"abc 123"</span>)
+	check(<span class="s">"Forced LTR direction"</span>, unicodeBidiVisualDirection(<span class="s">"بت 12"</span>, UNICODE_DIRECTION_LTR) = <span class="s">"12 تب"</span>)
+	check(<span class="s">"Trailing spaces use the paragraph level"</span>, unicodeBidiVisual(<span class="s">"بت  "</span>) = <span class="s">"  تب"</span>)
+	check(<span class="s">"Emoji sequences are kept"</span>, unicodeBidiVisual(<span class="s">"بت 👨‍👩‍👧"</span>) = <span class="s">"👨‍👩‍👧 تب"</span>)
+	check(<span class="s">"Visual order keeps the bytes"</span>, len(unicodeBidiVisual(<span class="s">"Ring لغة (2026)"</span>)) = len(<span class="s">"Ring لغة (2026)"</span>))
+	check(<span class="s">"Empty string"</span>, unicodeBidiVisual(<span class="s">""</span>) = <span class="s">""</span>)
+	check(<span class="s">"Bad direction raises an error"</span>, raisesError(<span class="s">'unicodeBidiVisualDirection("a", 5)'</span>))
+	check(<span class="s">"Visual order of invalid UTF-8 raises an error"</span>, raisesError(<span class="s">'unicodeBidiVisual("a" + char(0xFF))'</span>))
+
+	? <span class="s">"Shaping and visual order"</span>
+	check(<span class="s">"unicodeArabicVisual"</span>, unicodeToHex(unicodeArabicVisual(<span class="s">"سلام"</span>)) = <span class="s">"U+FEE1 U+FEFC U+FEB3"</span>)
+	check(<span class="s">"unicodeArabicVisual mixed"</span>, unicodeArabicVisual(<span class="s">"Ring لا"</span>) = <span class="s">"Ring "</span> + unicodeChar(0xFEFB))
+	check(<span class="s">"unicodeArabicVisualWrap"</span>, len(unicodeArabicVisualWrap(<span class="s">"هذا نص عربي طويل للتجربة"</span>, <span class="n">10</span>)) = <span class="n">3</span>)
+	check(<span class="s">"unicodeArabicVisualWrap lines fit"</span>, unicodeWidth(unicodeArabicVisualWrap(<span class="s">"هذا نص عربي طويل للتجربة"</span>, <span class="n">10</span>)[<span class="n">1</span>]) &lt;= <span class="n">10</span>)
+
+	? <span class="s">"Console output (Windows Terminal)"</span>
+	check(<span class="s">"Final Alef after a Lam form becomes isolated"</span>, unicodeToHex(utf8proc_avoidligatures(unicodeFromCodepoints([0xFEDF, 0xFE8E]))) = <span class="s">"U+FEDF U+FE8D"</span>)
+	check(<span class="s">"Marks between them are skipped"</span>, unicodeToHex(utf8proc_avoidligatures(unicodeFromCodepoints([0xFEE0, 0x64E, 0xFE8E]))) = <span class="s">"U+FEE0 U+064E U+FE8D"</span>)
+	check(<span class="s">"Alef with Hamza and Madda forms"</span>, unicodeToHex(utf8proc_avoidligatures(unicodeFromCodepoints([0xFEDF, 0xFE84, 0xFEDF, 0xFE82]))) = <span class="s">"U+FEDF U+FE83 U+FEDF U+FE81"</span>)
+	check(<span class="s">"Final Alef after other letters is kept"</span>, unicodeToHex(utf8proc_avoidligatures(unicodeFromCodepoints([0xFE91, 0xFE8E]))) = <span class="s">"U+FE91 U+FE8E"</span>)
+	check(<span class="s">"unicodeArabicConsole of Alef + Lam words"</span>, unicodeToHex(unicodeArabicConsole(<span class="s">"بالعالم"</span>)) = <span class="s">"U+FEE2 U+FEDF U+FE8D U+FECC U+FEDF U+FE8D U+FE91"</span>)
+	check(<span class="s">"unicodeArabicConsole keeps real Lam-Alef ligatures"</span>, unicodeToHex(unicodeArabicConsole(<span class="s">"سلام"</span>)) = <span class="s">"U+FEE1 U+FEFC U+FEB3"</span>)
+	check(<span class="s">"unicodeArabicConsole keeps the size"</span>, len(unicodeArabicConsole(<span class="s">"مرحبا بالعالم"</span>)) = len(unicodeArabicVisual(<span class="s">"مرحبا بالعالم"</span>)))
+	check(<span class="s">"unicodeArabicConsoleWrap"</span>, len(unicodeArabicConsoleWrap(<span class="s">"بالعالم فالكتاب كالقمر"</span>, <span class="n">8</span>)) = <span class="n">3</span>)
+	check(<span class="s">"Avoid ligatures of invalid UTF-8 raises an error"</span>, raisesError(<span class="s">'utf8proc_avoidligatures("a" + char(0xFF))'</span>))
+
+	? <span class="s">"Scripts and utilities"</span>
+	check(<span class="s">"unicodeScript"</span>, unicodeScript(<span class="s">"a"</span>) = <span class="s">"Latin"</span> <span class="k">and</span> unicodeScript(<span class="s">"ب"</span>) = <span class="s">"Arabic"</span> <span class="k">and</span> unicodeScript(<span class="s">"Ж"</span>) = <span class="s">"Cyrillic"</span> <span class="k">and</span>
+	      unicodeScript(<span class="s">"日"</span>) = <span class="s">"Han"</span> <span class="k">and</span> unicodeScript(<span class="s">"한"</span>) = <span class="s">"Hangul"</span> <span class="k">and</span> unicodeScript(<span class="s">"α"</span>) = <span class="s">"Greek"</span> <span class="k">and</span> unicodeScript(<span class="s">"א"</span>) = <span class="s">"Hebrew"</span>)
+	check(<span class="s">"unicodeScript of marks and digits"</span>, unicodeScript(0x64E) = <span class="s">"Arabic"</span> <span class="k">and</span> unicodeScript(<span class="s">"٣"</span>) = <span class="s">"Arabic"</span> <span class="k">and</span> unicodeScript(<span class="s">"3"</span>) = <span class="s">"Common"</span>)
+	check(<span class="s">"unicodeScript of punctuation and spaces"</span>, unicodeScript(<span class="s">" "</span>) = <span class="s">"Common"</span> <span class="k">and</span> unicodeScript(<span class="s">"!"</span>) = <span class="s">"Common"</span> <span class="k">and</span> unicodeScript(<span class="s">"😀"</span>) = <span class="s">"Common"</span>)
+	check(<span class="s">"unicodeIsCJK"</span>, unicodeIsCJK(<span class="s">"日"</span>) <span class="k">and</span> unicodeIsCJK(0x20000) <span class="k">and</span> ! unicodeIsCJK(<span class="s">"a"</span>) <span class="k">and</span> ! unicodeIsCJK(<span class="s">"あ"</span>))
+	check(<span class="s">"unicodeIsWide"</span>, unicodeIsWide(<span class="s">"日"</span>) <span class="k">and</span> unicodeIsWide(<span class="s">"😀"</span>) <span class="k">and</span> ! unicodeIsWide(<span class="s">"a"</span>))
+	check(<span class="s">"unicodeToHexBytes"</span>, unicodeToHexBytes(<span class="s">"a€"</span>) = <span class="s">"61 E2 82 AC"</span> <span class="k">and</span> unicodeToHexBytes(<span class="s">""</span>) = <span class="s">""</span>)
+	check(<span class="s">"unicodeInfo"</span>, substr(unicodeInfo(<span class="s">"بَ"</span>), <span class="s">"Characters: 1"</span>) &gt; <span class="n">0</span> <span class="k">and</span> substr(unicodeInfo(<span class="s">"بَ"</span>), <span class="s">"D8 A8 D9 8E"</span>) &gt; <span class="n">0</span>)
+	check(<span class="s">"unicodeInfo of invalid UTF-8"</span>, substr(unicodeInfo(<span class="s">"a"</span> + char(0xFF)), <span class="s">"61 FF"</span>) &gt; <span class="n">0</span>)
+
+	? <span class="s">"UnicodeString class"</span>
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"سلام"</span>)
+	check(<span class="s">"arabicShape"</span>, unicodeToHex(oText.<span class="f">arabicShape</span>().<span class="f">value</span>()) = <span class="s">"U+FEB3 U+FEFC U+FEE1"</span>)
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"سلام"</span>)
+	check(<span class="s">"arabicVisual"</span>, unicodeToHex(oText.<span class="f">arabicVisual</span>().<span class="f">value</span>()) = <span class="s">"U+FEE1 U+FEFC U+FEB3"</span>)
+	oText = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"ابت"</span>)
+	check(<span class="s">"bidiVisual"</span>, oText.<span class="f">bidiVisual</span>().<span class="f">value</span>() = <span class="s">"تبا"</span>)
+	oConsole = <span class="k">new</span> <span class="t">UnicodeString</span>(<span class="s">"بالعالم"</span>)
+	check(<span class="s">"arabicConsole"</span>, unicodeToHex(oConsole.<span class="f">arabicConsole</span>().<span class="f">value</span>()) = <span class="s">"U+FEE2 U+FEDF U+FE8D U+FECC U+FEDF U+FE8D U+FE91"</span>)
+	check(<span class="s">"info"</span>, substr(oText.<span class="f">info</span>(), <span class="s">"Codepoints: 3"</span>) &gt; <span class="n">0</span>)
+
+	? <span class="s">""</span>
+	? <span class="s">"Passed: "</span> + nShapingTestsPassed + <span class="s">"  Failed: "</span> + nShapingTestsFailed
+
+<span class="k">func</span> <span class="f">check</span> cName, lResult
+	<span class="k">if</span> lResult
+		nShapingTestsPassed++
+		? <span class="s">"  [PASS] "</span> + cName
+	<span class="k">else</span>
+		nShapingTestsFailed++
+		? <span class="s">"  [FAIL] "</span> + cName
+	<span class="k">ok</span>
+
+<span class="k">func</span> <span class="f">raisesError</span> cCode
+	<span class="c"># eval() is used because a "call" instruction that runs different functions can call the wrong one</span>
+	<span class="k">try</span>
+		eval(cCode)
+	<span class="k">catch</span>
+		<span class="k">return</span> <span class="k">True</span>
+	<span class="k">done</span>
+	<span class="k">return</span> <span class="k">False</span></code></pre></div></details>
 <div class="pager"><a href="#p-getting-started"><small>Previous</small>Getting started</a><a class="next" href="#p-api"><small>Next</small>API reference</a></div>
 <footer class="site">RingUTF8Proc - Unicode for Ring, made with ringdoc.</footer>
 </article></section><section class="part" id="p-api"><article>
